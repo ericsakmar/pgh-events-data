@@ -983,11 +983,11 @@
     "title": "Pittsburgh Indie",
     "subtitle": "Spotify",
     "url": "https://open.spotify.com/playlist/3bHROgTxhHazGaKYSdXTV7",
-    "timestamp": "2026-12-01T13:30:02.000Z",
+    "timestamp": "2026-12-05T15:56:45.000Z",
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72cfacb82c5cd8b8097fd2bb05d"
+    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84facb82c5cd8b8097fd2bb05d"
   },
   {
     "title": "Bottlerocket Staff Picks",
@@ -1037,7 +1037,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8465d6fe25581daf393de7ffea"
+    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c65d6fe25581daf393de7ffea"
   },
   {
     "title": "PGH Pride In The Pit (Episode 566)",
@@ -1720,6 +1720,46 @@
     "image": "https://i3.ytimg.com/vi/ffjCq6utDb8/hqdefault.jpg"
   },
   {
+    "title": "An Interview with ORIGAMI BUTTON",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/watch?v=DAL8oRH_GVg",
+    "timestamp": "2026-12-06T06:18:21.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i1.ytimg.com/vi/DAL8oRH_GVg/hqdefault.jpg"
+  },
+  {
+    "title": "Local Scene Shoutouts with DEAR MARYANNE #midwestemo",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/942QKnN663g",
+    "timestamp": "2026-12-05T21:00:18.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i2.ytimg.com/vi/942QKnN663g/hqdefault.jpg"
+  },
+  {
+    "title": "Sweet Blackberry and the Broken Thorns Live Pittsburgh PA #acousticmusic",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/ofePgT2xOUQ",
+    "timestamp": "2026-12-05T18:00:36.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i4.ytimg.com/vi/ofePgT2xOUQ/hqdefault.jpg"
+  },
+  {
+    "title": "Windwaker - Sirens Live Pittsburgh PA #metalcore",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/IYAYKOfv0zo",
+    "timestamp": "2026-12-05T15:00:21.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i2.ytimg.com/vi/IYAYKOfv0zo/hqdefault.jpg"
+  },
+  {
     "title": "An Interview with REJECTED",
     "subtitle": "NO SKIP",
     "url": "https://www.youtube.com/watch?v=62lFelIERTA",
@@ -1800,16 +1840,6 @@
     "image": "https://i1.ytimg.com/vi/DTTEH-7Iads/hqdefault.jpg"
   },
   {
-    "title": "Don Broco - Nightmare Tripping Live Pittsburgh PA #donbroco",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/VYR6kQWwuFI",
-    "timestamp": "2026-12-03T03:48:49.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i3.ytimg.com/vi/VYR6kQWwuFI/hqdefault.jpg"
-  },
-  {
     "title": "Dayseeker - Shapeshift Live Pittsburgh PA #dayseeker #metalcore",
     "subtitle": "NO SKIP",
     "url": "https://www.youtube.com/shorts/_1emPAZuURY",
@@ -1840,34 +1870,64 @@
     "image": "https://i2.ytimg.com/vi/qatQziw1Sd0/hqdefault.jpg"
   },
   {
-    "title": "Local Scene Shoutouts with NOIRXHEART #trapwave",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/piokZi0I354",
-    "timestamp": "2026-12-02T01:00:06.000Z",
+    "title": "Fake Grave - Live at Silver Eye - Pittsburgh, PA - 12-4-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=krgK_Z3KBBw",
+    "timestamp": "2026-12-06T05:10:42.000Z",
     "tags": [
       "youtube channel"
     ],
-    "image": "https://i1.ytimg.com/vi/piokZi0I354/hqdefault.jpg"
+    "image": "https://i4.ytimg.com/vi/krgK_Z3KBBw/hqdefault.jpg"
   },
   {
-    "title": "An Interview with SUPER SOMETIMES",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/watch?v=r02c11KljrQ",
-    "timestamp": "2026-12-02T00:13:50.000Z",
+    "title": "Princess - Live at Silver Eye - Pittsburgh, PA - 12-4-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=Mi3nFSg2xRQ",
+    "timestamp": "2026-12-06T05:10:36.000Z",
     "tags": [
       "youtube channel"
     ],
-    "image": "https://i3.ytimg.com/vi/r02c11KljrQ/hqdefault.jpg"
+    "image": "https://i2.ytimg.com/vi/Mi3nFSg2xRQ/hqdefault.jpg"
   },
   {
-    "title": "Beartooth - In Between Live Pittsburgh PA #beartooth #metalcore",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/jIQ47hWlgj4",
-    "timestamp": "2026-11-29T15:00:33.000Z",
+    "title": "Phlegm - Live at Silver Eye - Pittsburgh, PA - 12-4-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=Fhl71lU8ET4",
+    "timestamp": "2026-12-06T05:08:27.000Z",
     "tags": [
       "youtube channel"
     ],
-    "image": "https://i3.ytimg.com/vi/jIQ47hWlgj4/hqdefault.jpg"
+    "image": "https://i3.ytimg.com/vi/Fhl71lU8ET4/hqdefault.jpg"
+  },
+  {
+    "title": "Sorry Face - Live at Silver Eye - Pittsburgh, PA - 12-4-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=DdkReNS1s1I",
+    "timestamp": "2026-12-06T05:07:14.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i1.ytimg.com/vi/DdkReNS1s1I/hqdefault.jpg"
+  },
+  {
+    "title": "Kwarter Zip - Live at Silver Eye - Pittsburgh, PA - 12-4-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=PGfamawQ_1o",
+    "timestamp": "2026-12-06T05:06:25.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i1.ytimg.com/vi/PGfamawQ_1o/hqdefault.jpg"
+  },
+  {
+    "title": "Rex Tycoon - Live at Silver Eye - Pittsburgh, PA - 12-4-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=Q3htdNtGKWo",
+    "timestamp": "2026-12-06T05:04:34.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i2.ytimg.com/vi/Q3htdNtGKWo/hqdefault.jpg"
   },
   {
     "title": "Scarab - Live at The Rox Lab - Pittsburgh, PA - 12-2-2026 (FULL SHOW)",
@@ -1958,66 +2018,6 @@
       "youtube channel"
     ],
     "image": "https://i3.ytimg.com/vi/BHkkgJhxzSo/hqdefault.jpg"
-  },
-  {
-    "title": "Heaven On Earth - Live at Roboto - Pittsburgh, PA - 11-27-2026 (FULL SHOW)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=VWbQx7WxEFc",
-    "timestamp": "2026-11-30T01:38:34.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i3.ytimg.com/vi/VWbQx7WxEFc/hqdefault.jpg"
-  },
-  {
-    "title": "You Should Have Brought Me Flowers - Live at Roboto - Pittsburgh, PA - 11-27-2026 (FULL SHOW)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=DHKXoE76iRE",
-    "timestamp": "2026-11-30T01:37:52.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i1.ytimg.com/vi/DHKXoE76iRE/hqdefault.jpg"
-  },
-  {
-    "title": "Arrf - Live at Roboto - Pittsburgh, PA - 11-27-2026 (FULL SHOW)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=PMO7S4ovClQ",
-    "timestamp": "2026-11-30T01:37:50.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i1.ytimg.com/vi/PMO7S4ovClQ/hqdefault.jpg"
-  },
-  {
-    "title": "Wheretheforsythiablooms - Live at Roboto - Pittsburgh, PA - 11-27-2026 (FULL SHOW)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=x3PTK2N9bD0",
-    "timestamp": "2026-11-30T01:36:09.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i1.ytimg.com/vi/x3PTK2N9bD0/hqdefault.jpg"
-  },
-  {
-    "title": "Forty Winks - Live at Sheen's Place - Pittsburgh, PA - 11-22-2026 (FULL SHOW)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=Adl60UvcW4g",
-    "timestamp": "2026-11-23T03:39:56.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/Adl60UvcW4g/hqdefault.jpg"
-  },
-  {
-    "title": "Streetlight Manifesto - Live at Stage AE - Pittsburgh, PA - 11-21-2026 (FULL SHOW AUDIO)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=qsxIn4EF7tg",
-    "timestamp": "2026-11-22T07:29:32.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/qsxIn4EF7tg/hqdefault.jpg"
   },
   {
     "title": "Live & Direct Session with Lillie Gazer",
