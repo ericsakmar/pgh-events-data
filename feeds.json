@@ -987,7 +987,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84facb82c5cd8b8097fd2bb05d"
+    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c7c89fac405962577f64a0a68"
   },
   {
     "title": "Bottlerocket Staff Picks",
@@ -1420,6 +1420,16 @@
     "image": "https://i3.ytimg.com/vi/6VKX_2uBcqM/hqdefault.jpg"
   },
   {
+    "title": "Upcoming Show: Bastard Bearded Irishmen at Thunderbird Music Hall | Pittsburgh | Dec. 12",
+    "subtitle": "ThunderbirdTV",
+    "url": "https://www.youtube.com/watch?v=-Or2c8DeBik",
+    "timestamp": "2026-12-06T10:31:00.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i2.ytimg.com/vi/-Or2c8DeBik/hqdefault.jpg"
+  },
+  {
     "title": "Thundercuts: Dizgo ft. Big Blitz - Let’s Dance (David Bowie Cover) Clip | Live in Pittsburgh",
     "subtitle": "ThunderbirdTV",
     "url": "https://www.youtube.com/shorts/OU3l6ItaRnw",
@@ -1558,16 +1568,6 @@
       "youtube channel"
     ],
     "image": "https://i1.ytimg.com/vi/Tkm6Ah-Yuuc/hqdefault.jpg"
-  },
-  {
-    "title": "Weedeater – God Luck and Good Speed (Live in Pittsburgh)",
-    "subtitle": "ThunderbirdTV",
-    "url": "https://www.youtube.com/watch?v=mMasnpkIHbE",
-    "timestamp": "2026-09-05T03:51:16.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/mMasnpkIHbE/hqdefault.jpg"
   },
   {
     "title": "TACOMANIA 2023 - Battle Royal + Title Match",
@@ -1720,6 +1720,26 @@
     "image": "https://i3.ytimg.com/vi/ffjCq6utDb8/hqdefault.jpg"
   },
   {
+    "title": "EJ Fabiszewski Live Pittsburgh PA #singersongwriter",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/aKfOiLPMTtE",
+    "timestamp": "2026-12-06T18:00:12.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i2.ytimg.com/vi/aKfOiLPMTtE/hqdefault.jpg"
+  },
+  {
+    "title": "Don Broco - Nightmare Tripping Live Pittsburgh PA",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/uS-HBJ3Tc3s",
+    "timestamp": "2026-12-06T15:00:20.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i2.ytimg.com/vi/uS-HBJ3Tc3s/hqdefault.jpg"
+  },
+  {
     "title": "An Interview with ORIGAMI BUTTON",
     "subtitle": "NO SKIP",
     "url": "https://www.youtube.com/watch?v=DAL8oRH_GVg",
@@ -1848,26 +1868,6 @@
       "youtube channel"
     ],
     "image": "https://i4.ytimg.com/vi/_1emPAZuURY/hqdefault.jpg"
-  },
-  {
-    "title": "Punchline Live Pittsburgh PA #poppunk",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/YjPIO8RlNQM",
-    "timestamp": "2026-12-02T07:00:22.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/YjPIO8RlNQM/hqdefault.jpg"
-  },
-  {
-    "title": "New Music with MOOSECREEK PARK #midwestemo",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/qatQziw1Sd0",
-    "timestamp": "2026-12-02T04:20:18.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/qatQziw1Sd0/hqdefault.jpg"
   },
   {
     "title": "Fake Grave - Live at Silver Eye - Pittsburgh, PA - 12-4-2026 (FULL SHOW)",
