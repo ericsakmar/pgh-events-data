@@ -570,6 +570,16 @@
     "image": "https://www.buildthescene.com/wp-content/uploads/2026/02/the-Pennsylvania-Rock-Show-Flashback-Podcast-Artwork.png.jpg"
   },
   {
+    "title": "Episode 411",
+    "subtitle": "Cruel Noise",
+    "url": "https://cruelnoise.libsyn.com/episode-411",
+    "timestamp": "2026-12-11T03:47:00.000Z",
+    "tags": [
+      "podcast"
+    ],
+    "image": "https://ssl-static.libsyn.com/p/assets/c/5/b/0/c5b017eeb31e690e/cruel_podcast_new.jpg"
+  },
+  {
     "title": "Episode 410",
     "subtitle": "Cruel Noise",
     "url": "https://cruelnoise.libsyn.com/episode-410",
@@ -987,7 +997,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847778d11dd6d059e08621fb36"
+    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c7778d11dd6d059e08621fb36"
   },
   {
     "title": "Bottlerocket Staff Picks",
@@ -997,7 +1007,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845526329fc8364a9a655a3748"
+    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845526329fc8364a9a655a3748"
   },
   {
     "title": "Bottlerocket's Coming Attractions",
@@ -1007,7 +1017,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da841c38dd0441cd28534c84c163"
+    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da841c38dd0441cd28534c84c163"
   },
   {
     "title": "Up Next! at The Government Center",
@@ -1017,7 +1027,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84359a29499d4fa24f53727336"
+    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84359a29499d4fa24f53727336"
   },
   {
     "title": "DLTSGDOM!: Now Playing",
@@ -1098,6 +1108,16 @@
       "youtube channel"
     ],
     "image": "https://i2.ytimg.com/vi/1KBPrkQibwA/hqdefault.jpg"
+  },
+  {
+    "title": "You just don’t get it #comedypodcast #musicpodcast",
+    "subtitle": "I Quit My Band",
+    "url": "https://www.youtube.com/shorts/TtTjIsbM-fU",
+    "timestamp": "2026-12-11T02:09:07.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i1.ytimg.com/vi/TtTjIsbM-fU/hqdefault.jpg"
   },
   {
     "title": "The Most Disappointing Albums of 2026",
@@ -1238,16 +1258,6 @@
       "youtube channel"
     ],
     "image": "https://i3.ytimg.com/vi/nYI8DS1wfCE/hqdefault.jpg"
-  },
-  {
-    "title": "they actually never did a t-mobile ad #comedyshow #musicpodcast",
-    "subtitle": "I Quit My Band",
-    "url": "https://www.youtube.com/shorts/9AfbAlb8oMQ",
-    "timestamp": "2026-11-16T20:48:15.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/9AfbAlb8oMQ/hqdefault.jpg"
   },
   {
     "title": "Mannequin Pussy live at Thunderbird Music Hall in Pittsburgh, PA on April 08, 2024 #rock #punk #pop",
@@ -1720,6 +1730,46 @@
     "image": "https://i3.ytimg.com/vi/ffjCq6utDb8/hqdefault.jpg"
   },
   {
+    "title": "Grant Minnick Live Pittsburgh PA #singersongwriter",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/rXdf9bGrGQM",
+    "timestamp": "2026-12-10T21:00:09.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i3.ytimg.com/vi/rXdf9bGrGQM/hqdefault.jpg"
+  },
+  {
+    "title": "Gideon - No Love/No One Live New Kensington PA #hardcoremusic",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/BDGqcj5Jlig",
+    "timestamp": "2026-12-10T18:00:26.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i3.ytimg.com/vi/BDGqcj5Jlig/hqdefault.jpg"
+  },
+  {
+    "title": "The Origins of Fake Emo with SUMMERBRUISE #midwestemo",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/6YYJ2C6A7BI",
+    "timestamp": "2026-12-10T15:00:10.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i3.ytimg.com/vi/6YYJ2C6A7BI/hqdefault.jpg"
+  },
+  {
+    "title": "Lady Radiator - Box Turtle, Magnificent Isn’t She? Live Pittsburgh PA #posthardcore",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/Xda-JB9XMDo",
+    "timestamp": "2026-12-10T12:00:01.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i1.ytimg.com/vi/Xda-JB9XMDo/hqdefault.jpg"
+  },
+  {
     "title": "An Interview with COLETTA",
     "subtitle": "NO SKIP",
     "url": "https://www.youtube.com/watch?v=S2SD6n5JZig",
@@ -1830,44 +1880,34 @@
     "image": "https://i4.ytimg.com/vi/ofePgT2xOUQ/hqdefault.jpg"
   },
   {
-    "title": "Windwaker - Sirens Live Pittsburgh PA #metalcore",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/IYAYKOfv0zo",
-    "timestamp": "2026-12-05T15:00:21.000Z",
+    "title": "Brain Tourniquet - Live at Rock Room - Pittsburgh, PA - 12-9-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=S8Z93HMpxW0",
+    "timestamp": "2026-12-10T18:44:38.000Z",
     "tags": [
       "youtube channel"
     ],
-    "image": "https://i2.ytimg.com/vi/IYAYKOfv0zo/hqdefault.jpg"
+    "image": "https://i4.ytimg.com/vi/S8Z93HMpxW0/hqdefault.jpg"
   },
   {
-    "title": "An Interview with REJECTED",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/watch?v=62lFelIERTA",
-    "timestamp": "2026-12-04T05:34:09.000Z",
+    "title": "Madman - Live at Rock Room - Pittsburgh, PA - 12-9-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=VKxcL8jBn-Y",
+    "timestamp": "2026-12-10T18:43:42.000Z",
     "tags": [
       "youtube channel"
     ],
-    "image": "https://i3.ytimg.com/vi/62lFelIERTA/hqdefault.jpg"
+    "image": "https://i3.ytimg.com/vi/VKxcL8jBn-Y/hqdefault.jpg"
   },
   {
-    "title": "Crafting a Setlist with DEAR MARYANNE #midwestemo",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/w2XsaWgy97w",
-    "timestamp": "2026-12-03T21:00:16.000Z",
+    "title": "EKGs - Live at Rock Room - Pittsburgh, PA - 12-9-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=MJngKyzkLH0",
+    "timestamp": "2026-12-10T18:43:39.000Z",
     "tags": [
       "youtube channel"
     ],
-    "image": "https://i4.ytimg.com/vi/w2XsaWgy97w/hqdefault.jpg"
-  },
-  {
-    "title": "The New Album from NOIRXHEART #darktrap",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/yIiU_C5B9RY",
-    "timestamp": "2026-12-03T18:00:22.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/yIiU_C5B9RY/hqdefault.jpg"
+    "image": "https://i2.ytimg.com/vi/MJngKyzkLH0/hqdefault.jpg"
   },
   {
     "title": "Possum - Live at Bottlerocket - Pittsburgh, PA - 12-7-2026 (FULL SHOW)",
@@ -1990,34 +2030,14 @@
     "image": "https://i2.ytimg.com/vi/9YWUZdeGEew/hqdefault.jpg"
   },
   {
-    "title": "Higher Ground - Live at The Rox Lab - Pittsburgh, PA - 12-2-2026 (FULL SHOW)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=pSNQlGmcF9o",
-    "timestamp": "2026-12-04T04:27:30.000Z",
+    "title": "Live & Direct Session with Clear Creek SP",
+    "subtitle": "91.3 WYEP",
+    "url": "https://www.youtube.com/watch?v=wa5pGoXrBFg",
+    "timestamp": "2026-12-10T16:35:40.000Z",
     "tags": [
       "youtube channel"
     ],
-    "image": "https://i1.ytimg.com/vi/pSNQlGmcF9o/hqdefault.jpg"
-  },
-  {
-    "title": "Punchline - Live at The Roxian Theater - Pittsburgh, PA - 11-28-2026 (FULL SHOW AUDIO)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=v0sEvu2y8QU",
-    "timestamp": "2026-11-30T03:06:57.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i3.ytimg.com/vi/v0sEvu2y8QU/hqdefault.jpg"
-  },
-  {
-    "title": "Driveways - Live at The Roxian Theater - Pittsburgh, PA - 11-28-2026 (FULL SHOW AUDIO)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=fy_nOwMCgYI",
-    "timestamp": "2026-11-30T02:55:20.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i3.ytimg.com/vi/fy_nOwMCgYI/hqdefault.jpg"
+    "image": "https://i4.ytimg.com/vi/wa5pGoXrBFg/hqdefault.jpg"
   },
   {
     "title": "Live & Direct Session with Lillie Gazer",

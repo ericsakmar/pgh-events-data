@@ -30,23 +30,503 @@
     "city": "pgh"
   },
   {
-    "title": "Barkley Cove, Rupert Wates, Vida Chai",
-    "date": "2026-12-10T17:00:00.000Z",
-    "hasTime": false,
-    "location": "Acoustic Music Works",
-    "link": "https://acousticmusicworks.com/collections/concert-tickets/products/in-store-concert-december-10th-barkley-cove-rupert-wates-vida-chai-1-ticket",
-    "source": "https://acousticmusicworks.com/collections/concert-tickets",
-    "poster": "https://cdn.shopify.com/s/files/1/0442/6573/4306/files/COVE_WEB_540x.png?v=1794298467",
+    "title": "Comedy Royale",
+    "date": "2026-12-12T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/comedy-royale-7/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/07/comedy-royale.jpeg",
     "city": "pgh"
   },
   {
-    "poster": "https://belvederesultradive.com/images/lights.png",
-    "title": "LIGHTS, CAMERA",
-    "date": "2026-12-11T02:00:00.000Z",
-    "location": "Belvederes Ultra Dive",
-    "link": "https://belvederesultradive.com/",
-    "source": "https://belvederesultradive.com/",
+    "title": "The Arcade Hootenanny",
+    "date": "2026-12-12T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-hootenanny-7/",
+    "source": "https://www.arcadecomedytheater.com/events/",
     "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/12/the-arcade-hootenanny-att2mthf3uohwwmvn.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Penny Arcade: Kids Comedy Show",
+    "date": "2026-12-12T19:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/penny-arcade-kids-comedy-show-21/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/01/penny-arcade-kids-comedy-show.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "STAND-UP 101 Showcase: Saturday Edition",
+    "date": "2026-12-12T23:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/stand-up-101-showcase-saturday-edition/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/11/stand-up-101-showcase-saturday-edition-attmp2cdl5tjduwuv.png",
+    "city": "pgh"
+  },
+  {
+    "title": "The Arcade List",
+    "date": "2026-12-13T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-list-24/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/09/Bipocalypse-and-WKS-1212-square-image.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Co-Workers",
+    "date": "2026-12-13T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/co-workers-7/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2025/02/IMG_4156.jpeg",
+    "city": "pgh"
+  },
+  {
+    "title": "Bootleg Reboots",
+    "date": "2026-12-13T02:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/bootleg-reboots-13/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/11/bootleg-reboots-attjtsbiioevmu8wh.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Under the Radar: Independent Pittsburgh Improv",
+    "date": "2026-12-13T23:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/under-the-radar-independent-pittsburgh-improv-20/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/12/under-the-radar-independent-pittsburgh-i-attybzd05dslmbre5.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Improv Jam!",
+    "date": "2026-12-14T00:30:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/improv-jam-4/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/07/6.-UTR-General-Jam-Jam-Time-Details.png.png",
+    "city": "pgh"
+  },
+  {
+    "title": "STAND-UP 101 Showcase: Tuesday Edition",
+    "date": "2026-12-16T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/stand-up-101-showcase-tuesday-edition/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/11/stand-up-101-showcase-tuesday-edition-attjuilhwrmtqdcbg.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Miracle on Liberty Avenue: A Holiday Variety Special",
+    "date": "2026-12-18T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/miracle-on-liberty-avenue-a-holiday-variety-special/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/11/miracle-on-liberty-avenue-a-holiday-vari-attnwy4az1x17dlya.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Got Rights?",
+    "date": "2026-12-18T01:30:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/got-rights-23/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/11/got-rights-attsxtfteuhwokcel.png",
+    "city": "pgh"
+  },
+  {
+    "title": "House Team Hot Spot: Harold Night",
+    "date": "2026-12-19T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/house-team-hot-spot-harold-night-4/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/Hotspot-Current-Square-1.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Knights of the Arcade: Epic D&#038;D Adventure",
+    "date": "2026-12-19T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/knights-of-the-arcade-epic-dd-adventure-27/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/knights-of-the-arcade-epic-dd-adventure-2d5322f6235a.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Electric Slideshow",
+    "date": "2026-12-19T02:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/electric-slideshow-3/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/arcade-category-comedy.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Miracle on Liberty Avenue: A Holiday Variety Special",
+    "date": "2026-12-19T22:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/miracle-on-liberty-avenue-a-holiday-variety-special-2/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/11/miracle-on-liberty-avenue-a-holiday-vari-attnwy4az1x17dlya.png",
+    "city": "pgh"
+  },
+  {
+    "title": "The Arcade List",
+    "date": "2026-12-20T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-list-25/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/09/Template-Arcade-A-List.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Miracle on Liberty Avenue: A Holiday Variety Special",
+    "date": "2026-12-20T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/miracle-on-liberty-avenue-a-holiday-variety-special-3/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/11/miracle-on-liberty-avenue-a-holiday-vari-attnwy4az1x17dlya.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Comedy Bingo Night with Barbara, A Mother",
+    "date": "2026-12-20T02:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/comedy-bingo-night-with-barbara-a-mother-7/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/12/comedy-bingo-night-with-barbara-a-mother-attbwzhki6vpvou6v.png",
+    "city": "pgh"
+  },
+  {
+    "title": "New Blood: Student Showcase",
+    "date": "2026-12-20T23:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/new-blood-student-showcase-4/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/new-blood-student-showcase-7adb432d79a4.jpeg",
+    "city": "pgh"
+  },
+  {
+    "title": "Faculty Jam",
+    "date": "2026-12-21T00:30:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/faculty-jam/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/arcade-category-improv.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Fool Moon",
+    "date": "2027-01-03T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/fool-moon-13/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/09/Insta-Square.png",
+    "city": "pgh"
+  },
+  {
+    "title": "The Arcade Hootenanny",
+    "date": "2027-01-09T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-hootenanny-8/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2023/03/Hootenanny-Generic.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Penny Arcade: Kids Comedy Show",
+    "date": "2027-01-09T19:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/penny-arcade-kids-comedy-show-26/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2024/03/Penny-2024-ALL-1080x1080-1.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Unique: An Improv Show About Disabilities and Mental Health",
+    "date": "2027-01-10T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/unique-an-improv-show-about-disabilities-and-mental-health-5/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/12/unique-an-improv-show-about-disabilities-attjkkrvmuriiukst.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Dave Stewart &#038; Friends",
+    "date": "2027-01-24T02:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/dave-stewart-friends/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/arcade-category-standup.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Knights of the Arcade: Epic D&#038;D Adventure",
+    "date": "2027-01-31T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/knights-of-the-arcade-epic-dd-adventure-38/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/knights-of-the-arcade-epic-dd-adventure-2d5322f6235a.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "The Arcade Hootenanny",
+    "date": "2027-02-13T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-hootenanny-9/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2023/03/Hootenanny-Generic.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Penny Arcade: Kids Comedy Show",
+    "date": "2027-02-13T19:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/penny-arcade-kids-comedy-show-27/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2024/03/Penny-2024-ALL-1080x1080-1.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Comedy Royale: Improv Madness Tournament",
+    "date": "2027-02-27T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/comedy-royale-improv-madness-tournament/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/07/comedy-royale.jpeg",
+    "city": "pgh"
+  },
+  {
+    "title": "Knights of the Arcade: Epic D&#038;D Adventure",
+    "date": "2027-02-28T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/knights-of-the-arcade-epic-dd-adventure-37/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/knights-of-the-arcade-epic-dd-adventure-2d5322f6235a.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Comedy Royale: Improv Madness Tournament",
+    "date": "2027-03-06T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/comedy-royale-improv-madness-tournament-2/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/07/comedy-royale.jpeg",
+    "city": "pgh"
+  },
+  {
+    "title": "The Arcade Hootenanny",
+    "date": "2027-03-13T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-hootenanny-10/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2023/03/Hootenanny-Generic.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Comedy Royale: Improv Madness Tournament",
+    "date": "2027-03-13T01:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/comedy-royale-improv-madness-tournament-3/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/07/comedy-royale.jpeg",
+    "city": "pgh"
+  },
+  {
+    "title": "Penny Arcade: Kids Comedy Show",
+    "date": "2027-03-13T19:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/penny-arcade-kids-comedy-show-28/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2024/03/Penny-2024-ALL-1080x1080-1.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Comedy Royale: Improv Madness Tournament",
+    "date": "2027-03-20T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/comedy-royale-improv-madness-tournament-4/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/07/comedy-royale.jpeg",
+    "city": "pgh"
+  },
+  {
+    "title": "Comedy Royale: Improv Madness Tournament",
+    "date": "2027-03-27T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/comedy-royale-improv-madness-tournament-5/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/07/comedy-royale.jpeg",
+    "city": "pgh"
+  },
+  {
+    "title": "Knights of the Arcade: Epic D&#038;D Adventure",
+    "date": "2027-03-28T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/knights-of-the-arcade-epic-dd-adventure-36/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/knights-of-the-arcade-epic-dd-adventure-2d5322f6235a.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "The Arcade Hootenanny",
+    "date": "2027-04-10T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-hootenanny-11/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2023/03/Hootenanny-Generic.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Penny Arcade: Kids Comedy Show",
+    "date": "2027-04-10T18:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/penny-arcade-kids-comedy-show-29/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2024/03/Penny-2024-ALL-1080x1080-1.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Knights of the Arcade: Epic D&#038;D Adventure",
+    "date": "2027-04-25T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/knights-of-the-arcade-epic-dd-adventure-35/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/knights-of-the-arcade-epic-dd-adventure-2d5322f6235a.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Penny Arcade: Kids Comedy Show",
+    "date": "2027-05-08T18:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/penny-arcade-kids-comedy-show-30/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2024/03/Penny-2024-ALL-1080x1080-1.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "The Arcade Hootenanny",
+    "date": "2027-05-15T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-hootenanny-12/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2023/03/Hootenanny-Generic.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Knights of the Arcade: Epic D&#038;D Adventure",
+    "date": "2027-05-30T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/knights-of-the-arcade-epic-dd-adventure-34/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/knights-of-the-arcade-epic-dd-adventure-2d5322f6235a.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "The Arcade Hootenanny",
+    "date": "2027-06-12T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-hootenanny-13/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2023/03/Hootenanny-Generic.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Penny Arcade: Kids Comedy Show",
+    "date": "2027-06-12T18:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/penny-arcade-kids-comedy-show-31/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2024/03/Penny-2024-ALL-1080x1080-1.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Knights of the Arcade: Epic D&#038;D Adventure",
+    "date": "2027-06-27T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/knights-of-the-arcade-epic-dd-adventure-33/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/knights-of-the-arcade-epic-dd-adventure-2d5322f6235a.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "The Arcade Hootenanny",
+    "date": "2027-07-10T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/the-arcade-hootenanny-14/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2023/03/Hootenanny-Generic.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Penny Arcade: Kids Comedy Show",
+    "date": "2027-07-10T18:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/penny-arcade-kids-comedy-show-32/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2024/03/Penny-2024-ALL-1080x1080-1.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Knights of the Arcade: Epic D&#038;D Adventure",
+    "date": "2027-08-01T00:00:00.000Z",
+    "location": "Arcade Comedy Theater",
+    "link": "https://www.arcadecomedytheater.com/event/knights-of-the-arcade-epic-dd-adventure-32/",
+    "source": "https://www.arcadecomedytheater.com/events/",
+    "hasTime": true,
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/knights-of-the-arcade-epic-dd-adventure-2d5322f6235a.jpg",
     "city": "pgh"
   },
   {
@@ -137,16 +617,6 @@
     "link": "https://belvederesultradive.com/",
     "source": "https://belvederesultradive.com/",
     "hasTime": true,
-    "city": "pgh"
-  },
-  {
-    "title": "KING TUFF + SHEER MAG",
-    "date": "2026-12-11T01:00:00.000Z",
-    "location": "Bottlerocket Social Hall",
-    "link": "https://app.opendate.io/e/king-tuff-sheer-mag-december-10-2026-747339?default_theme=true",
-    "source": "https://app.opendate.io/v/bottlerocket-social-hall-1260",
-    "hasTime": true,
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/747/339/compressed/https___tbaagency.com_wp-content_uploads_2022_09_LEAD-IMAGE_King-Tuff-20-scaled.jpg?1788819125",
     "city": "pgh"
   },
   {
@@ -470,6 +940,26 @@
     "city": "pgh"
   },
   {
+    "title": "ALAIRE THOMAS",
+    "date": "2027-02-12T01:00:00.000Z",
+    "location": "Bottlerocket Social Hall",
+    "link": "https://app.opendate.io/e/alaire-thomas-february-11-2027-802151?default_theme=true",
+    "source": "https://app.opendate.io/v/bottlerocket-social-hall-1260",
+    "hasTime": true,
+    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/802/151/compressed/alairethomas_WIDE.jpg?1796252473",
+    "city": "pgh"
+  },
+  {
+    "title": "ALAIRE THOMAS",
+    "date": "2027-02-13T00:00:00.000Z",
+    "location": "Bottlerocket Social Hall",
+    "link": "https://app.opendate.io/e/alaire-thomas-february-12-2027-802153?default_theme=true",
+    "source": "https://app.opendate.io/v/bottlerocket-social-hall-1260",
+    "hasTime": true,
+    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/802/153/compressed/alairethomas_WIDE.jpg?1796252550",
+    "city": "pgh"
+  },
+  {
     "title": "BO JOHNSON (Friday)",
     "date": "2027-02-27T00:00:00.000Z",
     "location": "Bottlerocket Social Hall",
@@ -590,6 +1080,26 @@
     "city": "pgh"
   },
   {
+    "title": "OLIVIA CARTER",
+    "date": "2027-03-28T00:00:00.000Z",
+    "location": "Bottlerocket Social Hall",
+    "link": "https://app.opendate.io/e/olivia-carter-march-27-2027-798382?default_theme=true",
+    "source": "https://app.opendate.io/v/bottlerocket-social-hall-1260",
+    "hasTime": true,
+    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/798/382/compressed/open-uri20261210-903-i3q6h3.jpg?1796927361",
+    "city": "pgh"
+  },
+  {
+    "title": "OLIVIA CARTER",
+    "date": "2027-03-29T00:00:00.000Z",
+    "location": "Bottlerocket Social Hall",
+    "link": "https://app.opendate.io/e/olivia-carter-march-28-2027-798383?default_theme=true",
+    "source": "https://app.opendate.io/v/bottlerocket-social-hall-1260",
+    "hasTime": true,
+    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/798/383/compressed/open-uri20261210-914-7we0fb.jpg?1796932645",
+    "city": "pgh"
+  },
+  {
     "title": "STOMACH BOOK",
     "date": "2027-03-31T00:30:00.000Z",
     "location": "Bottlerocket Social Hall",
@@ -607,46 +1117,6 @@
     "source": "https://app.opendate.io/v/bottlerocket-social-hall-1260",
     "hasTime": true,
     "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/800/584/compressed/Screenshot_2026-12-08_at_12.07.56_PM.jpg?1796749694",
-    "city": "pgh"
-  },
-  {
-    "title": "MARK NORMAND (Thursday, Early)",
-    "date": "2027-04-09T00:00:00.000Z",
-    "location": "Bottlerocket Social Hall",
-    "link": "https://app.opendate.io/e/mark-normand-thursday-early-april-08-2027-746726?default_theme=true",
-    "source": "https://app.opendate.io/v/bottlerocket-social-hall-1260",
-    "hasTime": true,
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/746/726/compressed/open-uri20260831-879-6tskud.jpg?1788212511",
-    "city": "pgh"
-  },
-  {
-    "title": "MARK NORMAND (Thursday, Late)",
-    "date": "2027-04-09T02:30:00.000Z",
-    "location": "Bottlerocket Social Hall",
-    "link": "https://app.opendate.io/e/mark-normand-thursday-late-april-08-2027-746728?default_theme=true",
-    "source": "https://app.opendate.io/v/bottlerocket-social-hall-1260",
-    "hasTime": true,
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/746/728/compressed/open-uri20260831-886-y9iwel.jpg?1788213183",
-    "city": "pgh"
-  },
-  {
-    "title": "KNIFEPLAY",
-    "date": "2027-04-15T01:00:00.000Z",
-    "location": "Bottlerocket Social Hall",
-    "link": "https://app.opendate.io/e/knifeplay-april-14-2027-753347?default_theme=true",
-    "source": "https://app.opendate.io/v/bottlerocket-social-hall-1260",
-    "hasTime": true,
-    "poster": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/753/347/compressed/LEAD_Knifeplay_MarcusMaddox.jpg?1796324952",
-    "city": "pgh"
-  },
-  {
-    "title": "THURSDAY DECEMBER 10TH KEYLIGHT FILMS PRESENTS:THE PEE WEE HERMAN XMAS SPECIAL HOSTED BY ALISTAR MCQUEEN!!!",
-    "date": "2026-12-10T17:00:00.000Z",
-    "location": "Brillobox",
-    "link": "https://www.brilloboxpgh.com/events/event/thursday-december-10th-keylight-films-presentsthe-pee-wee-herman-xmas-special-hosted-by-alistar-mcqueen/",
-    "source": "https://www.brilloboxpgh.com/events/",
-    "hasTime": false,
-    "poster": "https://www.brilloboxpgh.com/wp-content/uploads/2026/10/IMG_9723.jpg",
     "city": "pgh"
   },
   {
@@ -739,23 +1209,13 @@
     "city": "pgh"
   },
   {
-    "title": "O Christmas Tea: A British Comedy (Matinee Show)",
-    "date": "2026-12-10T20:00:00.000Z",
-    "location": "Carnegie Library of Homestead Music Hall",
-    "link": "https://librarymusichall.com/event/o-christmas-tea-a-british-comedy-2",
-    "source": "https://librarymusichall.com/all-shows",
+    "title": "DECEMBER 31ST NEW YEARS EVE WITH GUN RAY!!!! FREE CHAMPAGNE TOAST AT MIDNIGHT!!! MORE INFO COMING!!!",
+    "date": "2026-12-31T05:00:00.000Z",
+    "location": "Brillobox",
+    "link": "https://www.brilloboxpgh.com/events/event/december-31st-new-years-eve-with-gun-ray-free-champagne-toast-at-midnight-more-info-coming/",
+    "source": "https://www.brilloboxpgh.com/events/",
     "hasTime": true,
-    "poster": "https://static.spacecrafted.com/c947aedbb0bf4c13af7f3f62445a12ae/i/d9b626b0737542df99df7bfefddff41a/1/4SoifmQpDrHbZJ6Vx83Qx/Munhall_400%20x%20400.jpg",
-    "city": "pgh"
-  },
-  {
-    "title": "O Christmas Tea: A British Comedy",
-    "date": "2026-12-11T00:30:00.000Z",
-    "location": "Carnegie Library of Homestead Music Hall",
-    "link": "https://librarymusichall.com/event/o-christmas-tea-a-british-comedy",
-    "source": "https://librarymusichall.com/all-shows",
-    "hasTime": true,
-    "poster": "https://static.spacecrafted.com/c947aedbb0bf4c13af7f3f62445a12ae/i/d9b626b0737542df99df7bfefddff41a/1/4SoifmQpDrHbZJ6Vx83Qx/Munhall_400%20x%20400.jpg",
+    "poster": "https://www.brilloboxpgh.com/wp-content/uploads/2026/11/IMG_9360-3.jpg",
     "city": "pgh"
   },
   {
@@ -779,13 +1239,23 @@
     "city": "pgh"
   },
   {
-    "title": "Thursday Night Jazz: Lou Stellute Quintet (with Three Tenors!) Presents Something to Talk About",
-    "date": "2026-12-11T00:00:00.000Z",
-    "location": "City of Asylum",
-    "link": "https://cityofasylum.org/program/thursday-night-jazz-lou-stellute-quintet/",
-    "source": "https://cityofasylum.org/events/",
+    "title": "Tim Dillon",
+    "date": "2027-02-14T00:00:00.000Z",
+    "location": "Carnegie Library of Homestead Music Hall",
+    "link": "https://librarymusichall.com/event/tim-dillon-3",
+    "source": "https://librarymusichall.com/all-shows",
     "hasTime": true,
-    "poster": "https://cityofasylum.org/wp-content/uploads/2026/07/grey.png",
+    "poster": "https://static.spacecrafted.com/c947aedbb0bf4c13af7f3f62445a12ae/i/cb0f35c5a80141428c50a4ba54c15574/1/4SoifmQpDrHbZJ6Vx83Qx/TimDillon_1080x1080_square_CHMH.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "Tim Dillon (Late Show)",
+    "date": "2027-02-14T02:30:00.000Z",
+    "location": "Carnegie Library of Homestead Music Hall",
+    "link": "https://librarymusichall.com/event/tim-dillon-4",
+    "source": "https://librarymusichall.com/all-shows",
+    "hasTime": true,
+    "poster": "https://static.spacecrafted.com/c947aedbb0bf4c13af7f3f62445a12ae/i/cb0f35c5a80141428c50a4ba54c15574/1/4SoifmQpDrHbZJ6Vx83Qx/TimDillon_1080x1080_square_CHMH.jpg",
     "city": "pgh"
   },
   {
@@ -1179,16 +1649,6 @@
     "city": "pgh"
   },
   {
-    "title": "The Danny RecTET",
-    "date": "2026-12-11T00:00:00.000Z",
-    "location": "Con Alma",
-    "link": "https://www.conalmapgh.com/jazz/danny-rectenwald-guitar-duo-6jwkd",
-    "source": "https://www.conalmapgh.com/jazz",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/65414c2386238e2d628d6951/1790714543049-GQIQPEPH6XI19AG874KQ/90%5B1%5D.png",
-    "city": "pgh"
-  },
-  {
     "title": "Paul Thompson's \"Waynetet\"",
     "date": "2026-12-12T00:00:00.000Z",
     "location": "Con Alma",
@@ -1389,6 +1849,16 @@
     "city": "pgh"
   },
   {
+    "title": "Teddy Pantelas Trio",
+    "date": "2027-01-15T00:00:00.000Z",
+    "location": "Con Alma",
+    "link": "https://www.conalmapgh.com/jazz/teddy-pantelas-trio",
+    "source": "https://www.conalmapgh.com/jazz",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/65414c2386238e2d628d6951/1796864280643-PJ97AKU2HZLVR65V727I/IMG_9070+-+teddypantelas%281%29.jpeg",
+    "city": "pgh"
+  },
+  {
     "title": "Ken Karsh Trio",
     "date": "2027-01-17T22:00:00.000Z",
     "location": "Con Alma",
@@ -1409,13 +1879,13 @@
     "city": "pgh"
   },
   {
-    "title": "Three Sides",
-    "date": "2026-12-10T17:00:00.000Z",
-    "location": "Crafthouse Stage & Grill",
-    "link": "https://crafthousepgh.com/three-sides-%e2%88%99-december-10-2026/",
-    "source": "https://crafthousepgh.com/events-shows/",
-    "hasTime": false,
-    "poster": "https://crafthousepgh.com/wp-content/uploads/2026/11/12.10.26-three-sides-website-photo-1.jpg",
+    "title": "Jack Turner Group",
+    "date": "2027-01-22T00:00:00.000Z",
+    "location": "Con Alma",
+    "link": "https://www.conalmapgh.com/jazz/vpzvod11hzacytm9ubxkytms01fu6r-lmzdm",
+    "source": "https://www.conalmapgh.com/jazz",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/65414c2386238e2d628d6951/1779495210452-VCAABCPU5RAW3FKNY920/turner.jpg",
     "city": "pgh"
   },
   {
@@ -2135,7 +2605,7 @@
     "link": "https://www.simpletix.com/e/the-glitterbox-annual-holiday-extravaganza-tickets-296555",
     "source": "https://gbx.simpletix.com/",
     "hasTime": true,
-    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/380/2026GlitterboxHolidayExtravaganza630doorssmall.jpg",
+    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/560/2026GlitterboxHolidayExtravaganza630doorssmall.jpg",
     "city": "pgh"
   },
   {
@@ -2145,7 +2615,7 @@
     "link": "https://www.simpletix.com/e/fat-collective-presents-stuffed-tickets-299235",
     "source": "https://gbx.simpletix.com/",
     "hasTime": true,
-    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/380/IMG-20261113-WA00001.jpg",
+    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/560/IMG-20261113-WA00001.jpg",
     "city": "pgh"
   },
   {
@@ -2155,7 +2625,7 @@
     "link": "https://www.simpletix.com/e/the-new-olds-video-fest-2026-tickets-301176",
     "source": "https://gbx.simpletix.com/",
     "hasTime": true,
-    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/380/newoldsvideo12-26-26small.png",
+    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/560/newoldsvideo12-26-26small.png",
     "city": "pgh"
   },
   {
@@ -2165,7 +2635,7 @@
     "link": "https://www.simpletix.com/e/treebeans-presents-showtunapalooza-tickets-301708",
     "source": "https://gbx.simpletix.com/",
     "hasTime": true,
-    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/380/showtunapalooza1-9-27small.jpg",
+    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/560/showtunapalooza1-9-27small.jpg",
     "city": "pgh"
   },
   {
@@ -2175,17 +2645,7 @@
     "link": "https://www.simpletix.com/e/toxic-tempt-fete-s-2nd-annual-anti-valenti-tickets-304047",
     "source": "https://gbx.simpletix.com/",
     "hasTime": true,
-    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/380/TempteFeteTOXIC2-13-27.png",
-    "city": "pgh"
-  },
-  {
-    "title": "BLENDR WITH DJ RAYJACK & SPECIAL GUESTS",
-    "date": "2026-12-10T17:00:00.000Z",
-    "location": "The Goldmark",
-    "link": "https://www.thegoldmark.com/events/2025/5/22/blendr-with-dj-rayjack-x39ss-c6k4n-4amna-6sjf7-dxnkt-8sgfp-2jhkl-tsjn7-ktp67-9f6k2-cyzrd-dnkbs-l5edf",
-    "source": "http://www.thegoldmark.com/events",
-    "hasTime": false,
-    "poster": "https://images.squarespace-cdn.com/content/v1/56083afde4b062e5cb984964/1767974205599-X5BLOEBMH99XA6MVH2KA/Blendr.JPEG",
+    "poster": "https://cdn.simpletix.com/061a0c3f-1f7b-4166-938e-d883d9b287b7/shows/560/TempteFeteTOXIC2-13-27.png",
     "city": "pgh"
   },
   {
@@ -2309,16 +2769,6 @@
     "city": "pgh"
   },
   {
-    "title": "The Return of the GBG Drum Circle!",
-    "date": "2026-12-11T00:00:00.000Z",
-    "location": "Green Beacon Gallery",
-    "link": "https://www.greenbeacongallery.com/events/the-return-of-the-gbg-drum-circle",
-    "source": "https://www.greenbeacongallery.com/events",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/632e0854d1c7e207465da312/1791913671124-AHVZS1GMSQ1RSIZ6FARQ/DC1210+post+copy.jpg",
-    "city": "pgh"
-  },
-  {
     "title": "July in Christmas!",
     "date": "2026-12-12T23:00:00.000Z",
     "location": "Green Beacon Gallery",
@@ -2386,16 +2836,6 @@
     "source": "https://www.greenbeacongallery.com/events",
     "hasTime": true,
     "poster": "https://images.squarespace-cdn.com/content/v1/632e0854d1c7e207465da312/1795483876802-LCP3DMTVSM6T0646O5Z6/Zinesburg+square+copy.jpg",
-    "city": "pgh"
-  },
-  {
-    "title": "Kyle Gordon",
-    "date": "2026-12-11T01:00:00.000Z",
-    "location": "Jergel's Rhythm Grille",
-    "link": "https://druskyentertainment.com/event/kyle-gordon/jergels-rhythm-grille/",
-    "source": "https://druskyentertainment.com/calendar/?rhp_paged=1&rhp_event_display=&rhp_bar_rhp_gen=0&rhp_bar_rhp_venue=169773&rhp_bar_rhp_month=0",
-    "hasTime": true,
-    "poster": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/a7b9b9b5e0fae133fb5b294c56b81d12.jpg",
     "city": "pgh"
   },
   {
@@ -2505,7 +2945,7 @@
     "link": "https://druskyentertainment.com/event/jagged-little-thrill-the-alanis-christmas-experience/jergels-rhythm-grille/",
     "source": "https://druskyentertainment.com/calendar/?rhp_paged=1&rhp_event_display=&rhp_bar_rhp_gen=0&rhp_bar_rhp_venue=169773&rhp_bar_rhp_month=0",
     "hasTime": true,
-    "poster": "https://druskyentertainment.com/wp-content/uploads/2026/10/jagged-little-thrill-the-alanis-christmas-experience.jpeg",
+    "poster": "https://druskyentertainment.com/wp-content/uploads/2026/12/jagged-little-thrill-the-alanis-christmas-experience.jpeg",
     "city": "pgh"
   },
   {
@@ -2639,6 +3079,16 @@
     "city": "pgh"
   },
   {
+    "title": "Wizard Fest: The Ultimate Wizard Inspired Party Experience",
+    "date": "2027-01-17T23:00:00.000Z",
+    "location": "Jergel's Rhythm Grille",
+    "link": "https://druskyentertainment.com/event/wizard-fest-the-ultimate-wizard-inspired-party-experience/jergels-rhythm-grille/",
+    "source": "https://druskyentertainment.com/calendar/?rhp_paged=1&rhp_event_display=&rhp_bar_rhp_gen=0&rhp_bar_rhp_venue=169773&rhp_bar_rhp_month=0",
+    "hasTime": true,
+    "poster": "https://druskyentertainment.com/wp-content/uploads/2026/10/wizard-fest-the-ultimate-wizard-inspired-party-experience.jpeg",
+    "city": "pgh"
+  },
+  {
     "title": "Factory 500: Carnegie International + ICA Pittsburgh Tour",
     "date": "2026-12-11T17:00:00.000Z",
     "location": "Mattress Factory",
@@ -2652,6 +3102,15 @@
     "date": "2027-03-05T17:00:00.000Z",
     "location": "Mattress Factory",
     "link": "https://mattress.org/events/amanda-ross-ho-performance-untitled-demolition-hyphen/",
+    "source": "https://mattress.org/calendar/",
+    "hasTime": true,
+    "city": "pgh"
+  },
+  {
+    "title": "Garden Party: GARDEN",
+    "date": "2027-06-11T17:00:00.000Z",
+    "location": "Mattress Factory",
+    "link": "https://mattress.org/events/garden-party-garden/",
     "source": "https://mattress.org/calendar/",
     "hasTime": true,
     "city": "pgh"
@@ -2794,16 +3253,6 @@
     "hasTime": true,
     "poster": "https://moondogs.us/wp-content/uploads/2026/11/Nieds-Hotel-Band-1-30-27-980x980.jpg",
     "city": "pgh"
-  },
-  {
-    "title": "Genre Is Death, The Art Gray Noizz Quintet, and OGUA",
-    "date": "2026-12-11T01:00:00.000Z",
-    "hasTime": true,
-    "location": "123 Pleasant Street",
-    "link": "https://events.leapevents.com/event/genre-is-death-w-",
-    "source": "https://events.leapevents.com/events/14326",
-    "poster": "https://sc-events.s3.amazonaws.com/14326/10483461/bbde45f2b2a864c667ffb6d6faba7aab65aa31d06dc0280422ac8085065d829f/92dade18-f03f-4920-9a91-3473f8248d88_fit_300.jpg",
-    "city": "mgw"
   },
   {
     "title": "Negative Outlook - No Ring Wrestling w/ Silk Stockings, Blight Year and Burlesque",
@@ -3015,16 +3464,6 @@
     "city": "mgw"
   },
   {
-    "title": "Pappy from theCAUSE (Solo)",
-    "date": "2026-12-11T01:00:00.000Z",
-    "location": "Park House",
-    "link": "https://parkhouse412.com/event/pappy-from-thecause-solo-10/",
-    "source": "https://parkhouse412.com/calendar/list/",
-    "hasTime": true,
-    "poster": "https://parkhouse412.com/wp-content/uploads/2025/11/Park-House-Logo.png",
-    "city": "pgh"
-  },
-  {
     "title": "Carlina Ricca",
     "date": "2026-12-12T01:00:00.000Z",
     "location": "Park House",
@@ -3135,6 +3574,16 @@
     "city": "pgh"
   },
   {
+    "title": "Brad Wagner",
+    "date": "2027-02-14T01:00:00.000Z",
+    "location": "Park House",
+    "link": "https://parkhouse412.com/event/brad-wagner-8/",
+    "source": "https://parkhouse412.com/calendar/list/",
+    "hasTime": true,
+    "poster": "https://parkhouse412.com/wp-content/uploads/2025/11/Park-House-Logo.png",
+    "city": "pgh"
+  },
+  {
     "title": "DIMWIT, THREADED, ROLLING STONY, BRAKE RUN",
     "date": "2026-12-11T17:00:00.000Z",
     "location": "Perry-House Productions",
@@ -3152,16 +3601,6 @@
     "link": "https://www.ticketleap.events/tickets/perry-house/drips",
     "source": "https://events.ticketleap.com/events/perry-house",
     "hasTime": true,
-    "city": "pgh"
-  },
-  {
-    "title": "MILE TO GO TOUR 2026 with Holdyn Barder &#038; Michael James",
-    "date": "2026-12-11T00:00:00.000Z",
-    "location": "Poetry Lounge",
-    "link": "https://www.poetrymillvale.com/event/mile-to-go-tour-2026-with-holdyn-barder-michael-james/",
-    "source": "https://www.poetrymillvale.com/events/month/",
-    "hasTime": true,
-    "poster": "https://www.poetrymillvale.com/wp-content/uploads/2026/06/Poetry-Lounge-presents-8.jpg",
     "city": "pgh"
   },
   {
@@ -3224,16 +3663,6 @@
     "city": "pgh"
   },
   {
-    "title": "DISTANT",
-    "date": "2026-12-10T17:00:00.000Z",
-    "location": "Preserving Underground",
-    "link": "https://www.etix.com/ticket/p/96344828/distantinto-despair-tour-2026-new-kensington-preserving",
-    "source": "https://www.preservingunderground.com/shows",
-    "hasTime": false,
-    "poster": "https://static.wixstatic.com/media/41a88f_aede4e22ba7944499568e70fac3fc3f4~mv2.jpg/v1/fill/w_264,h_264,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/41a88f_aede4e22ba7944499568e70fac3fc3f4~mv2.jpg",
-    "city": "pgh"
-  },
-  {
     "title": "TORTURE",
     "date": "2026-12-18T17:00:00.000Z",
     "location": "Preserving Underground",
@@ -3290,7 +3719,7 @@
     "link": "https://www.preservingconcerts.com/events/boundaries-2",
     "source": "https://www.preservingunderground.com/shows",
     "hasTime": false,
-    "poster": "https://static.wixstatic.com/media/41a88f_2b57f8a679674ebca551d12cda7fd5a1~mv2.jpg/v1/fill/w_147,h_147,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_auto/41a88f_2b57f8a679674ebca551d12cda7fd5a1~mv2.jpg",
+    "poster": "https://static.wixstatic.com/media/41a88f_2b57f8a679674ebca551d12cda7fd5a1~mv2.jpg/v1/fill/w_264,h_264,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/41a88f_2b57f8a679674ebca551d12cda7fd5a1~mv2.jpg",
     "city": "pgh"
   },
   {
@@ -3300,7 +3729,7 @@
     "link": "https://www.preservingconcerts.com/events/haywire-2",
     "source": "https://www.preservingunderground.com/shows",
     "hasTime": false,
-    "poster": "https://static.wixstatic.com/media/41a88f_632468321c4a4669afe40b02830ce461~mv2.jpg/v1/fill/w_147,h_184,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_auto/41a88f_632468321c4a4669afe40b02830ce461~mv2.jpg",
+    "poster": "https://static.wixstatic.com/media/41a88f_632468321c4a4669afe40b02830ce461~mv2.jpg/v1/fill/w_264,h_264,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/41a88f_632468321c4a4669afe40b02830ce461~mv2.jpg",
     "city": "pgh"
   },
   {
@@ -3310,7 +3739,7 @@
     "link": "https://www.preservingconcerts.com/events/nile-coroner",
     "source": "https://www.preservingunderground.com/shows",
     "hasTime": false,
-    "poster": "https://static.wixstatic.com/media/41a88f_66a2817576004c1596e07db242be54b1~mv2.jpg/v1/fill/w_147,h_147,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_auto/41a88f_66a2817576004c1596e07db242be54b1~mv2.jpg",
+    "poster": "https://static.wixstatic.com/media/41a88f_66a2817576004c1596e07db242be54b1~mv2.jpg/v1/fill/w_264,h_264,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_auto/41a88f_66a2817576004c1596e07db242be54b1~mv2.jpg",
     "city": "pgh"
   },
   {
@@ -3534,16 +3963,6 @@
     "city": "pgh"
   },
   {
-    "title": "Flyleaf with Lacey Sturm - 20th Anniv. Tour - The Final U.S. Chapter",
-    "date": "2027-04-20T22:00:00.000Z",
-    "location": "Roxian Theatre presented by Citizens",
-    "link": "https://www.livenation.com/event/1ApZkpeGkdIGDVw/flyleaf-with-lacey-sturm-20th-anniv-tour-the-final-u-s-chapter",
-    "source": "https://www.livenation.com/venue/KovZ917Ax13/roxian-theatre-presented-by-citizens-events",
-    "hasTime": true,
-    "poster": "https://s1.ticketm.net/dam/a/fbd/03cbf54b-b653-4cdc-96a6-5014f66cafbd_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-    "city": "pgh"
-  },
-  {
     "title": "Old Gods Of Appalachia - Voices In The Dark Tour",
     "date": "2027-04-21T23:00:00.000Z",
     "location": "Roxian Theatre presented by Citizens",
@@ -3705,26 +4124,6 @@
     "city": "pgh"
   },
   {
-    "title": "Voodoo Glow Skulls X The Koffin Kats\t\t\t\t\t\t\t\t\t\t\t\t\tSpecial Guest: The Raging Nathans",
-    "date": "2026-12-11T01:00:00.000Z",
-    "location": "Mr. Smalls Theatre",
-    "link": "https://mrsmalls.com/events/voodooglowskulls-x-koffinkats/",
-    "source": "https://mrsmalls.com/listing",
-    "hasTime": true,
-    "poster": "https://mrsmalls.com/wp-content/uploads/2026/08/12-10-26-KKVGS_v2.png",
-    "city": "pgh"
-  },
-  {
-    "title": "Greggy_oke Karaoke\t\t\t\t\t\t\t\t\t\t\t\t\tPittsburgh City Paper (🪦) Best of 2025 \"Best Karaoke\" Winner! 🏆",
-    "date": "2026-12-11T01:00:00.000Z",
-    "location": "Mr. Smalls Cafe",
-    "link": "https://mrsmalls.com/events/greggy_oke-karaoke-95/",
-    "source": "https://mrsmalls.com/listing",
-    "hasTime": true,
-    "poster": "https://mrsmalls.com/wp-content/uploads/2026/03/White-Black-and-Red-Stand-Up-Comedy-Poster.png",
-    "city": "pgh"
-  },
-  {
     "title": "Start Making Sense – Talking Heads Tribute",
     "date": "2026-12-12T01:00:00.000Z",
     "location": "Mr. Smalls Theatre",
@@ -3755,13 +4154,13 @@
     "city": "pgh"
   },
   {
-    "title": "AcoustiCafe Open Stage\t\t\t\t\t\t\t\t\t\t\t\t\tAcousticafe host TBA!",
+    "title": "AcoustiCafe Open Stage\t\t\t\t\t\t\t\t\t\t\t\t\tAcousticafe host Dan Styslinger ft Ryan Caldwell and The EastShore Chorale!",
     "date": "2026-12-15T00:00:00.000Z",
     "location": "The Funhouse at Mr. Smalls",
     "link": "https://mrsmalls.com/events/acousticafe-open-stage-65/",
     "source": "https://mrsmalls.com/listing",
     "hasTime": true,
-    "poster": "https://mrsmalls.com/wp-content/uploads/2026/05/AC-LOGONEW-scaled.jpg",
+    "poster": "https://mrsmalls.com/wp-content/uploads/2026/09/dan_website_20261214.png",
     "city": "pgh"
   },
   {
@@ -3832,6 +4231,16 @@
     "source": "https://mrsmalls.com/listing",
     "hasTime": true,
     "poster": "https://mrsmalls.com/wp-content/uploads/2026/12/Girl-After-Dark-1.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Coffee With Krampus\t\t\t\t\t\t\t\t\t\t\t\t\tMEET AND TAKE PICTURES WITH KRAMPUS!",
+    "date": "2026-12-19T19:00:00.000Z",
+    "location": "Mr. Smalls Cafe",
+    "link": "https://mrsmalls.com/events/coffee-with-krampus-2/",
+    "source": "https://mrsmalls.com/listing",
+    "hasTime": true,
+    "poster": "https://mrsmalls.com/wp-content/uploads/2026/12/phonto-scaled.jpg",
     "city": "pgh"
   },
   {
@@ -4805,6 +5214,16 @@
     "city": "pgh"
   },
   {
+    "title": "Will Linley – Could This Be Forever?\t\t\t\t\t\t\t\t\t\t\t\t\tSpecial Guest: David Alexander",
+    "date": "2027-04-16T01:00:00.000Z",
+    "location": "The Funhouse at Mr. Smalls",
+    "link": "https://mrsmalls.com/events/will-linley/",
+    "source": "https://mrsmalls.com/listing",
+    "hasTime": true,
+    "poster": "https://mrsmalls.com/wp-content/uploads/2026/12/4-15-26_WILLLINLEY-1-scaled.jpg",
+    "city": "pgh"
+  },
+  {
     "title": "Beach Weather – New Aesthetic Tour\t\t\t\t\t\t\t\t\t\t\t\t\tSpecial Guest: Kevian Kraemer, Appleby",
     "date": "2027-04-17T01:00:00.000Z",
     "location": "Mr. Smalls Theatre",
@@ -4912,6 +5331,16 @@
     "source": "https://mrsmalls.com/listing",
     "hasTime": true,
     "poster": "https://mrsmalls.com/wp-content/uploads/2026/03/White-Black-and-Red-Stand-Up-Comedy-Poster-2.png",
+    "city": "pgh"
+  },
+  {
+    "title": "mike watt + the missingmen: static tour 2027",
+    "date": "2027-04-30T00:30:00.000Z",
+    "location": "The Funhouse at Mr. Smalls",
+    "link": "https://mrsmalls.com/events/mike-watt-the-missingmen/",
+    "source": "https://mrsmalls.com/listing",
+    "hasTime": true,
+    "poster": "https://mrsmalls.com/wp-content/uploads/2026/12/04-29-27_MikeWatt_v2.png",
     "city": "pgh"
   },
   {
@@ -5185,36 +5614,6 @@
     "city": "pgh"
   },
   {
-    "title": "City in the Forest - Appalachia Premiere",
-    "date": "2026-12-10T17:00:00.000Z",
-    "location": "Spirit",
-    "link": "https://spiritpgh.com/calendar/2026/12/10/city-in-the-forest-appalachia-premiere",
-    "source": "https://www.spiritpgh.com/events",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/5500fa72e4b0bce6805d867a/1794942926773-11R80KMW01VZNGO9S5OC/image0+%283%29.jpeg",
-    "city": "pgh"
-  },
-  {
-    "title": "Christmas on the Moon, Baby",
-    "date": "2026-12-11T00:00:00.000Z",
-    "location": "Spirit",
-    "link": "https://spiritpgh.com/calendar/2026/12/10/christmas-on-the-moon-baby",
-    "source": "https://www.spiritpgh.com/events",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/5500fa72e4b0bce6805d867a/1795186065089-BHB516WV5D2TS5FUYOO1/mb.jpg",
-    "city": "pgh"
-  },
-  {
-    "title": "Buscrates & DJ Sweetheart",
-    "date": "2026-12-11T04:00:00.000Z",
-    "location": "Spirit",
-    "link": "https://spiritpgh.com/calendar/2026/12/10/buscrates-amp-dj-sweetheart",
-    "source": "https://www.spiritpgh.com/events",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/5500fa72e4b0bce6805d867a/1796140024547-OY5TAHHWGSOTTQF7QA0J/Bus+%26+Sweetheart+1210.png",
-    "city": "pgh"
-  },
-  {
     "title": "In Bed by Ten",
     "date": "2026-12-11T23:00:00.000Z",
     "location": "Spirit",
@@ -5262,6 +5661,16 @@
     "source": "https://www.spiritpgh.com/events",
     "hasTime": true,
     "poster": "https://images.squarespace-cdn.com/content/v1/5500fa72e4b0bce6805d867a/1791925001035-DCM44BJ57SDHJKYBX347/PRF_DEC26_final.jpg",
+    "city": "pgh"
+  },
+  {
+    "title": "eclectic brunch",
+    "date": "2026-12-13T17:00:00.000Z",
+    "location": "Spirit",
+    "link": "https://spiritpgh.com/calendar/2026/11/22/eclectic-brunch-tsnde-2yhms-ywy2y",
+    "source": "https://www.spiritpgh.com/events",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/5500fa72e4b0bce6805d867a/1796921697285-GXYOI66ZQJS2LYKYO6AX/17299.png",
     "city": "pgh"
   },
   {
@@ -5675,16 +6084,6 @@
     "city": "pgh"
   },
   {
-    "title": "91.3 WYEP Presents &#8211; Angela Autumn",
-    "date": "2026-12-11T00:00:00.000Z",
-    "location": "Thunderbird Cafe & Music Hall",
-    "link": "https://thunderbirdmusichall.com/event/91-3-wyep-presents-angela-autumn/thunderbird-cafe-music-hall/pittsburgh-pennsylvania/",
-    "source": "https://thunderbirdmusichall.com/shows/?view=list",
-    "hasTime": true,
-    "poster": "https://thunderbirdmusichall.com/wp-content/uploads/2026/10/91-3-wyep-presents-angela-autumn.jpeg",
-    "city": "pgh"
-  },
-  {
     "title": "Feliz Navibrah! Brahctopus with Ekoostik Hookah &#038; The Moat Rats",
     "date": "2026-12-12T00:00:00.000Z",
     "location": "Thunderbird Cafe & Music Hall",
@@ -5885,13 +6284,13 @@
     "city": "pgh"
   },
   {
-    "title": "Heated Rivalry Night",
+    "title": "HEATED DANCE PARTY: The Ultimate Rivalry Night",
     "date": "2027-02-06T01:00:00.000Z",
     "location": "Thunderbird Cafe & Music Hall",
-    "link": "https://thunderbirdmusichall.com/event/heated-rivalry-night/thunderbird-cafe-music-hall/pittsburgh-pennsylvania/",
+    "link": "https://thunderbirdmusichall.com/event/heated-dance-party-the-ultimate-rivalry-night/thunderbird-cafe-music-hall/pittsburgh-pennsylvania/",
     "source": "https://thunderbirdmusichall.com/shows/?view=list",
     "hasTime": true,
-    "poster": "https://thunderbirdmusichall.com/wp-content/uploads/2026/12/heated-rivalry-night.jpeg",
+    "poster": "https://thunderbirdmusichall.com/wp-content/uploads/2026/12/heated-dance-party-the-ultimate-rivalry-night.jpeg",
     "city": "pgh"
   },
   {
@@ -6105,15 +6504,6 @@
     "city": "pgh"
   },
   {
-    "title": "Astronomy On Tap",
-    "date": "2026-12-11T00:00:00.000Z",
-    "location": "Trace Brewing",
-    "link": "https://www.tracebloomfield.com/calendar-1/2026/12/10/astronomy-on-tap",
-    "source": "https://www.tracebloomfield.com/calendar-1?view=list",
-    "hasTime": true,
-    "city": "pgh"
-  },
-  {
     "title": "C-ROC Winter Gathering",
     "date": "2026-12-12T00:30:00.000Z",
     "location": "Trace Brewing",
@@ -6290,16 +6680,6 @@
     "hasTime": true,
     "poster": "https://www.warhol.org/wp-content/uploads/2026/11/Whitney-Low-Res-Press-Photo-Sandy-Kim.png",
     "city": "pgh"
-  },
-  {
-    "title": "Lakeside Effects",
-    "date": "2026-12-11T00:00:00.000Z",
-    "location": "Westside Bowl",
-    "link": "https://westsidebowl.com/event/lakeside-effects/",
-    "source": "https://westsidebowl.com/events/",
-    "hasTime": true,
-    "poster": "https://westsidebowl.com/wp-content/uploads/2026/11/896425181_1634623381775418_806122466862007451_n.jpg",
-    "city": "yng"
   },
   {
     "title": "Dungeon Synth Night",
@@ -6572,58 +6952,8 @@
     "city": "yng"
   },
   {
-    "title": "No Hitter🎵",
-    "date": "2026-12-13T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "BANTHA CLOSED",
-    "date": "2026-12-25T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "Art Donsky🎵",
-    "date": "2026-12-11T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "Jim's Holiday Mixer🎵",
-    "date": "2026-12-17T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "Foundations🎵",
-    "date": "2026-12-14T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "Desk",
-    "date": "2026-12-16T00:00:00.000Z",
+    "title": "Craftochists🧶",
+    "date": "2026-12-22T00:00:00.000Z",
     "location": "Bantha Tea Bar",
     "link": "https://www.banthateabar.com/calendar",
     "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
@@ -6642,48 +6972,8 @@
     "city": "pgh"
   },
   {
-    "title": "PSST📝",
-    "date": "2026-12-31T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "Craftochists🧶",
-    "date": "2026-12-22T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "Heat Signal🎧",
-    "date": "2026-12-19T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "Green Burial Book Club📖",
-    "date": "2026-12-21T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "Open Improv🥁",
-    "date": "2026-12-15T01:00:00.000Z",
+    "title": "Thomas Dimuzio🎵",
+    "date": "2026-12-27T00:00:00.000Z",
     "location": "Bantha Tea Bar",
     "link": "https://www.banthateabar.com/calendar",
     "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
@@ -6702,6 +6992,66 @@
     "city": "pgh"
   },
   {
+    "title": "Jim's Holiday Mixer🎵",
+    "date": "2026-12-17T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
+    "title": "Desk",
+    "date": "2026-12-16T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
+    "title": "No Hitter🎵",
+    "date": "2026-12-13T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
+    "title": "Foundations🎵",
+    "date": "2026-12-14T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
+    "title": "Green Burial Book Club📖",
+    "date": "2026-12-21T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
+    "title": "Heat Signal🎧",
+    "date": "2026-12-19T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
     "title": "Loose Leaf Writer's Group🖊",
     "date": "2026-12-27T21:30:00.000Z",
     "location": "Bantha Tea Bar",
@@ -6712,8 +7062,28 @@
     "city": "pgh"
   },
   {
-    "title": "Thomas Dimuzio🎵",
-    "date": "2026-12-27T00:00:00.000Z",
+    "title": "PSST📝",
+    "date": "2026-12-31T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
+    "title": "BANTHA CLOSED",
+    "date": "2026-12-25T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
+    "title": "Open Improv🥁",
+    "date": "2026-12-15T01:00:00.000Z",
     "location": "Bantha Tea Bar",
     "link": "https://www.banthateabar.com/calendar",
     "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
@@ -6724,56 +7094,6 @@
   {
     "title": "Monday Jam",
     "date": "2026-12-28T23:00:00.000Z",
-    "location": "Velum Fermentation",
-    "link": "https://www.velumfermentation.com/events/",
-    "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.getbento.com/accounts/0302abcc397d473ee45d815949e66462/media/images/39248logo1.png",
-    "city": "pgh"
-  },
-  {
-    "title": "A Celtic Rock Christmas!",
-    "date": "2026-12-10T23:00:00.000Z",
-    "location": "Velum Fermentation",
-    "link": "https://www.velumfermentation.com/events/",
-    "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.getbento.com/accounts/0302abcc397d473ee45d815949e66462/media/images/39248logo1.png",
-    "city": "pgh"
-  },
-  {
-    "title": "Sk8 Night",
-    "date": "2026-12-13T22:00:00.000Z",
-    "location": "Velum Fermentation",
-    "link": "https://www.velumfermentation.com/events/",
-    "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.getbento.com/accounts/0302abcc397d473ee45d815949e66462/media/images/39248logo1.png",
-    "city": "pgh"
-  },
-  {
-    "title": "CLOSED",
-    "date": "2026-12-25T00:00:00.000Z",
-    "location": "Velum Fermentation",
-    "link": "https://www.velumfermentation.com/events/",
-    "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.getbento.com/accounts/0302abcc397d473ee45d815949e66462/media/images/39248logo1.png",
-    "city": "pgh"
-  },
-  {
-    "title": "CLOSED",
-    "date": "2026-12-24T00:00:00.000Z",
-    "location": "Velum Fermentation",
-    "link": "https://www.velumfermentation.com/events/",
-    "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.getbento.com/accounts/0302abcc397d473ee45d815949e66462/media/images/39248logo1.png",
-    "city": "pgh"
-  },
-  {
-    "title": "Breakfast with Santa",
-    "date": "2026-12-12T15:00:00.000Z",
     "location": "Velum Fermentation",
     "link": "https://www.velumfermentation.com/events/",
     "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
@@ -6794,6 +7114,46 @@
   {
     "title": "Holiday Wildflower Doggie Yoga",
     "date": "2026-12-13T17:00:00.000Z",
+    "location": "Velum Fermentation",
+    "link": "https://www.velumfermentation.com/events/",
+    "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.getbento.com/accounts/0302abcc397d473ee45d815949e66462/media/images/39248logo1.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Breakfast with Santa",
+    "date": "2026-12-12T15:00:00.000Z",
+    "location": "Velum Fermentation",
+    "link": "https://www.velumfermentation.com/events/",
+    "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.getbento.com/accounts/0302abcc397d473ee45d815949e66462/media/images/39248logo1.png",
+    "city": "pgh"
+  },
+  {
+    "title": "CLOSED",
+    "date": "2026-12-24T00:00:00.000Z",
+    "location": "Velum Fermentation",
+    "link": "https://www.velumfermentation.com/events/",
+    "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.getbento.com/accounts/0302abcc397d473ee45d815949e66462/media/images/39248logo1.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Sk8 Night",
+    "date": "2026-12-13T22:00:00.000Z",
+    "location": "Velum Fermentation",
+    "link": "https://www.velumfermentation.com/events/",
+    "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.getbento.com/accounts/0302abcc397d473ee45d815949e66462/media/images/39248logo1.png",
+    "city": "pgh"
+  },
+  {
+    "title": "CLOSED",
+    "date": "2026-12-25T00:00:00.000Z",
     "location": "Velum Fermentation",
     "link": "https://www.velumfermentation.com/events/",
     "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
@@ -6972,6 +7332,16 @@
     "city": "pgh"
   },
   {
+    "title": "Flyleaf with Lacey Sturm - 20th Anniv. Tour - The Final U.S. Chapter",
+    "date": "2027-04-20T23:00:00.000Z",
+    "location": "Citizens Live at The Wylie",
+    "link": "https://www.livenation.com/event/1AvbZ_bGknxHldz/flyleaf-with-lacey-sturm-20th-anniv-tour-the-final-u-s-chapter",
+    "source": "https://www.livenation.com/venue/KovZ917AYrv/citizens-live-at-the-wylie-events",
+    "hasTime": true,
+    "poster": "https://s1.ticketm.net/dam/a/fbd/03cbf54b-b653-4cdc-96a6-5014f66cafbd_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+    "city": "pgh"
+  },
+  {
     "title": "Warren Zeiders: No Brakes Tour",
     "date": "2027-04-23T23:30:00.000Z",
     "location": "Citizens Live at The Wylie",
@@ -6992,20 +7362,20 @@
     "city": "pgh"
   },
   {
-    "title": "Jeff Dunham Inappropriate Contact",
+    "title": "Jeff Dunham Inappropriate Contact: Matinee Show",
     "date": "2027-04-25T19:00:00.000Z",
     "location": "Citizens Live at The Wylie",
-    "link": "https://www.livenation.com/event/1AvbZ_pGkRqRXJJ/jeff-dunham-inappropriate-contact",
+    "link": "https://www.livenation.com/event/1AvbZ_pGkRqRXJJ/jeff-dunham-inappropriate-contact-matinee-show",
     "source": "https://www.livenation.com/venue/KovZ917AYrv/citizens-live-at-the-wylie-events",
     "hasTime": true,
     "poster": "https://s1.ticketm.net/dam/a/033/e88c32fd-c803-4513-b6f3-d1311a023033_TABLET_LANDSCAPE_LARGE_16_9.jpg",
     "city": "pgh"
   },
   {
-    "title": "Sarah Silverman Live",
+    "title": "Sarah Silverman Live: Evening Show",
     "date": "2027-04-26T00:00:00.000Z",
     "location": "Citizens Live at The Wylie",
-    "link": "https://www.livenation.com/event/16pZkpdvFZAGe7AC/sarah-silverman-live",
+    "link": "https://www.livenation.com/event/16pZkpdvFZAGe7AC/sarah-silverman-live-evening-show",
     "source": "https://www.livenation.com/venue/KovZ917AYrv/citizens-live-at-the-wylie-events",
     "hasTime": true,
     "poster": "https://s1.ticketm.net/dam/a/f51/3fa6a666-7d94-4856-b745-5cbb1dfbbf51_TABLET_LANDSCAPE_LARGE_16_9.jpg",
@@ -7078,16 +7448,6 @@
     "link": "https://www.therobotoproject.com/calendar.html",
     "source": "https://www.therobotoproject.com/calendar.html",
     "hasTime": true,
-    "city": "pgh"
-  },
-  {
-    "title": "You Should Have Brought Me Flowers, The Entire Earth, Ruth e. Toothless, Tilt Contrls, Sick of Waiting",
-    "date": "2026-12-11T00:30:00.000Z",
-    "location": "The Mr. Roboto Project",
-    "link": "https://www.therobotoproject.com/calendar.html",
-    "source": "https://www.therobotoproject.com/calendar.html",
-    "hasTime": true,
-    "poster": "https://i.imgur.com/IZPcI1t.jpeg",
     "city": "pgh"
   },
   {
@@ -7233,16 +7593,6 @@
     "source": "https://www.therobotoproject.com/calendar.html",
     "hasTime": true,
     "poster": "https://i.imgur.com/fRSqzZ2.png",
-    "city": "pgh"
-  },
-  {
-    "title": "Subculture Xmas Market",
-    "date": "2026-12-10T23:00:00.000Z",
-    "location": "Collapse",
-    "link": "https://collapsepgh.com/",
-    "source": "https://collapsepgh.com/",
-    "hasTime": true,
-    "poster": "https://collapsepgh.com/img/BjNcD1ERlP-1210.jpeg",
     "city": "pgh"
   },
   {
