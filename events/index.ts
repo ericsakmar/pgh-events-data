@@ -105,7 +105,7 @@ export const getEvents = async () => {
     collapse,
   ];
 
-  const devSources = [roboto, collapse];
+  const devSources = [governmentCenter];
 
   const sources =
     process.env.NODE_ENV === "development" ? devSources : allSources;
