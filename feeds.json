@@ -987,7 +987,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72caf9f2f9dea611c2589ffccad"
+    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af9f2f9dea611c2589ffccad"
   },
   {
     "title": "Bottlerocket Staff Picks",
@@ -997,7 +997,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c5526329fc8364a9a655a3748"
+    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845526329fc8364a9a655a3748"
   },
   {
     "title": "Bottlerocket's Coming Attractions",
@@ -1033,7 +1033,7 @@
     "title": "Steel City Violence",
     "subtitle": "Spotify",
     "url": "https://open.spotify.com/playlist/39wtmUHDbA9XbZePrSJg1t",
-    "timestamp": "2026-12-16T17:35:36.000Z",
+    "timestamp": "2026-12-19T17:11:26.000Z",
     "tags": [
       "playlist"
     ],
@@ -1710,6 +1710,26 @@
     "image": "https://i3.ytimg.com/vi/ffjCq6utDb8/hqdefault.jpg"
   },
   {
+    "title": "Long Beach DIY with STATESIDE #poppunk",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/BFHNU4KDTXM",
+    "timestamp": "2026-12-19T18:00:07.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i3.ytimg.com/vi/BFHNU4KDTXM/hqdefault.jpg"
+  },
+  {
+    "title": "Silverstein - Smile in Your Sleep Live Pittsburgh PA #posthardcore",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/pCTp3fReucA",
+    "timestamp": "2026-12-19T15:00:19.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i1.ytimg.com/vi/pCTp3fReucA/hqdefault.jpg"
+  },
+  {
     "title": "Local Scene Shoutouts with CHEEM #nupop",
     "subtitle": "NO SKIP",
     "url": "https://www.youtube.com/shorts/mKbIjDEsC8A",
@@ -1838,26 +1858,6 @@
       "youtube channel"
     ],
     "image": "https://i1.ytimg.com/vi/DngkWu4kKks/hqdefault.jpg"
-  },
-  {
-    "title": "Introducing WE CAME AS ROMANS #metalcore",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/Jfixyet2W-c",
-    "timestamp": "2026-12-14T18:00:33.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i3.ytimg.com/vi/Jfixyet2W-c/hqdefault.jpg"
-  },
-  {
-    "title": "Keep Flying - Stormchaser Live Pittsburgh PA #punkmusic",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/7EHMkR-RRqw",
-    "timestamp": "2026-12-14T15:00:30.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i4.ytimg.com/vi/7EHMkR-RRqw/hqdefault.jpg"
   },
   {
     "title": "Love Monologue - Live at Roboto - Pittsburgh, PA - 12-17-2026 (FULL SHOW)",
