@@ -96,7 +96,7 @@
     "link": "https://www.arcadecomedytheater.com/event/faculty-jam/",
     "source": "https://www.arcadecomedytheater.com/events/",
     "hasTime": true,
-    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/08/arcade-category-improv.png",
+    "poster": "https://www.arcadecomedytheater.com/wp-content/uploads/2026/12/FACULTY-JAM.png",
     "city": "pgh"
   },
   {
@@ -2068,6 +2068,16 @@
     "city": "pgh"
   },
   {
+    "title": "Three Sides",
+    "date": "2027-01-07T17:00:00.000Z",
+    "location": "Crafthouse Stage & Grill",
+    "link": "https://crafthousepgh.com/three-sides-%e2%88%99-january-7-2027/",
+    "source": "https://crafthousepgh.com/events-shows/",
+    "hasTime": false,
+    "poster": "https://crafthousepgh.com/wp-content/uploads/2026/12/1.7.27-three-sides-website-photo.jpg",
+    "city": "pgh"
+  },
+  {
     "title": "Obey Your Master-America’s #1 Metallica Tribute",
     "date": "2027-01-08T17:00:00.000Z",
     "location": "Crafthouse Stage & Grill",
@@ -2740,6 +2750,7 @@
   {
     "title": "Jon Worthy / Nick Gubert",
     "date": "2026-12-26T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6afb56ba3c4228258ff4b8b9_6af7c3c1eae56f54a5953049_Screen%2520Shot%25202026-11-13%2520at%25209.13.04%2520PM.png",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/jon-worthy-nick-gubert",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2749,6 +2760,7 @@
   {
     "title": "A Winter Caravan Tour: Alan Getto / Caylan Hays / Danny Malone / The Star Family Singers",
     "date": "2026-12-29T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b14bea9fc9cf45e06973d26_Pittsburgh%20(1).png",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/a-winter-caravan-tour-alan-getto-caylan-hays-danny-malone-the-star-family-singers",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2758,6 +2770,7 @@
   {
     "title": "xRepresentx / Dead Against / Dissection of Spirit / While Saints Perish / xVealx",
     "date": "2027-01-08T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b25cff59c7b48ddac024232_xrepresentx.jpg",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/xrepresentx-dead-against-dissection-of-spirit-while-saints-perish-xvealx",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2767,6 +2780,7 @@
   {
     "title": "Flashpoint Run / Noa Jordan / Derek Johnson",
     "date": "2027-01-09T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b14c972101b10ee7d017056_flashyyy.jpg",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/flashpoint-run-noa-jordan-derek-johnson",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2776,6 +2790,7 @@
   {
     "title": "Tom Kurlander / Pale Blue Sound",
     "date": "2027-01-14T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b14c4c3681372d0b782d78a_tomtomtom%2C.avif",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/tom-kurlander-pale-blue-sound-t366o",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2785,6 +2800,7 @@
   {
     "title": "Deep AF: DJ Rave Matthews Band / Cosmic Drip",
     "date": "2027-01-16T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b25c2064adb338df80af353_Screen%20Shot%202026-12-18%20at%206.29.53%20PM.png",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/deep-af-dj-rave-matthews-band-cosmic-drip",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2794,6 +2810,7 @@
   {
     "title": "John Davis & The Cicadas / Peter Peter Hughes",
     "date": "2027-01-17T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b05cbc3a563d1df662d4acf_6afb56b9278ee8bec777e56a_6af7bf59129c1c7c871ae983_Screen%2520Shot%25202026-11-13%2520at%25208.53.03%2520PM.jpg",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/john-davis-the-cicadas-peter-peter-hughes",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2803,6 +2820,7 @@
   {
     "title": "Eliza Edens / Julianna Warner / Vireo",
     "date": "2027-01-17T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21bb4/6a8dc2f4629a13b4f9fb490e_mayreh-october-16.jpg",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/eliza-edens-julianna-warner-vireo",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2812,6 +2830,7 @@
   {
     "title": "Cruz Camp / Boys in Blue Stripes / Dogs on Water",
     "date": "2027-01-24T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b14c26e42eeacba0b8ba3de_unnamed.jpg",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/cruz-camp-boys-in-blue-stripes-dogs-on-water",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2821,6 +2840,7 @@
   {
     "title": "Viennetia / King Cash / Big Nuke / X6Jade / Brothamans / Off/Waite / Car2unes / Trick, the Kid / Straye / DYW",
     "date": "2027-01-29T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b25c2ef08ed194f71542372_downtheroot.png",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/viennetia-big-nuke-x6jade-brothamans-off-waite-car2unes-trick-the-kid-straye-dyw",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2830,6 +2850,7 @@
   {
     "title": "Late / Law Jaw / Such a Fun Age",
     "date": "2027-01-30T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b14c7c561081be2f427e264_funfunfunnyhjhb.png",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/late-law-jaw-such-a-fun-age",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2839,6 +2860,7 @@
   {
     "title": "Carini / Rebel Revolver / Macroplastics",
     "date": "2027-02-05T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b1df57eac487abdf936f6d0_IMG_4155.jpeg",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/carini-rebel-revolver-macroplastics",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2848,6 +2870,7 @@
   {
     "title": "Jesse Beaman / Eli Weidman / Miracle Finds",
     "date": "2027-03-12T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b25c4db76cd8c94c08c13ab_IMG_7672.jpeg",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/jesse-beaman-eli-weidman-miracle-finds",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -2857,6 +2880,7 @@
   {
     "title": "Ryley Walker",
     "date": "2027-03-28T17:00:00.000Z",
+    "poster": "https://cdn.prod.website-files.com/6a7dc6abb7dc39efecd21b85/6b145d03f69102e6040c4fec_Screen%20Shot%202026-12-01%20at%202.59.33%20PM.png",
     "location": "The Government Center",
     "link": "https://www.thegovernmentcenter.com/events/events/ryley-walker",
     "source": "https://www.thegovernmentcenter.com/event/list",
@@ -5727,6 +5751,16 @@
     "city": "pgh"
   },
   {
+    "title": "TITLE TOWN Soul & Funk Party",
+    "date": "2027-01-03T02:00:00.000Z",
+    "location": "Spirit",
+    "link": "https://spiritpgh.com/calendar/2025/11/1/title-town-soul-amp-funk-partys-halloween-hangover-zt8cm-d2z4x-r74r9-yr69w-3e7pn-b4r2b-8hf2p-wbmh7-b5krh-8gt5s-xsygs-nxr5c",
+    "source": "https://www.spiritpgh.com/events",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/5500fa72e4b0bce6805d867a/1797788417479-LYYQ6WILC7F5K2D09YZA/tt.jpg",
+    "city": "pgh"
+  },
+  {
     "title": "Quality Control",
     "date": "2027-01-10T02:00:00.000Z",
     "location": "Spirit",
@@ -5888,16 +5922,6 @@
   },
   {
     "title": "Steelers Tailgate",
-    "date": "2026-12-20T17:00:00.000Z",
-    "location": "Stage AE",
-    "link": "https://promowestlive.com/pittsburgh/stage-ae/2026/12/steelers-tailgate2",
-    "source": "https://promowestlive.com/pittsburgh/stage-ae",
-    "hasTime": true,
-    "poster": "https://promowest.imgix.net/events/eH0KA9LiBDzLNij6BL5oBdYKOErsAFGi6D8Fuioa.jpg?auto=compress%2Cformat&crop=faces%2Ctop&fit=crop&h=225&w=300&s=052e9d52380172245eb72d130b477302",
-    "city": "pgh"
-  },
-  {
-    "title": "Steelers Tailgate",
     "date": "2026-12-27T17:00:00.000Z",
     "location": "Stage AE",
     "link": "https://promowestlive.com/pittsburgh/stage-ae/2026/12/steelers-tailgate3",
@@ -6034,6 +6058,16 @@
     "source": "https://promowestlive.com/pittsburgh/stage-ae",
     "hasTime": true,
     "poster": "https://promowest.imgix.net/artists/Xrbcuwn9V0lDpqBsuA5lTUQp6DaDSV9D2fR2LkOQ.jpg?auto=compress%2Cformat&crop=faces%2Ctop&fit=crop&h=225&w=300&s=04fdd4836ccb0216c710c613ec3f7ab8",
+    "city": "pgh"
+  },
+  {
+    "title": "underscores: Galleria - North American Chapter",
+    "date": "2027-03-11T00:00:00.000Z",
+    "location": "Stage AE",
+    "link": "https://promowestlive.com/pittsburgh/stage-ae/2027/03/underscores-galleria-north-american-chapter",
+    "source": "https://promowestlive.com/pittsburgh/stage-ae",
+    "hasTime": true,
+    "poster": "https://promowest.imgix.net/artists/L73HOOBtaZbfTqU6vTP7RlvzG0k1aLqozaWzJO2k.jpg?auto=compress%2Cformat&crop=faces%2Ctop&fit=crop&h=225&w=300&s=2880e300326ae93eea5bfa795581f61d",
     "city": "pgh"
   },
   {
@@ -6785,6 +6819,36 @@
     "city": "yng"
   },
   {
+    "title": "Thomas Dimuzio🎵",
+    "date": "2026-12-27T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
+    "title": "Craftochists🧶",
+    "date": "2026-12-22T00:00:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
+    "title": "Loose Leaf Writer's Group🖊",
+    "date": "2026-12-27T21:30:00.000Z",
+    "location": "Bantha Tea Bar",
+    "link": "https://www.banthateabar.com/calendar",
+    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
+    "hasTime": true,
+    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
+    "city": "pgh"
+  },
+  {
     "title": "PSST📝",
     "date": "2026-12-31T00:00:00.000Z",
     "location": "Bantha Tea Bar",
@@ -6805,38 +6869,8 @@
     "city": "pgh"
   },
   {
-    "title": "Craftochists🧶",
-    "date": "2026-12-22T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
     "title": "Open Improv🥁",
     "date": "2026-12-29T01:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "BANTHA CLOSED",
-    "date": "2026-12-25T00:00:00.000Z",
-    "location": "Bantha Tea Bar",
-    "link": "https://www.banthateabar.com/calendar",
-    "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
-    "hasTime": true,
-    "poster": "https://images.squarespace-cdn.com/content/v1/589b4a379de4bbae87c5b4c1/1487971492528-YUT3YEI7JD7686IWPL13/Bantha-logo_FINAL_web.png?format=500w",
-    "city": "pgh"
-  },
-  {
-    "title": "Loose Leaf Writer's Group🖊",
-    "date": "2026-12-27T21:30:00.000Z",
     "location": "Bantha Tea Bar",
     "link": "https://www.banthateabar.com/calendar",
     "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
@@ -6855,8 +6889,8 @@
     "city": "pgh"
   },
   {
-    "title": "Thomas Dimuzio🎵",
-    "date": "2026-12-27T00:00:00.000Z",
+    "title": "BANTHA CLOSED",
+    "date": "2026-12-25T00:00:00.000Z",
     "location": "Bantha Tea Bar",
     "link": "https://www.banthateabar.com/calendar",
     "source": "https://calendar.google.com/calendar/ical/315c83af04e2750a795a7463729bcd697de4ff043f539791e0397a4ef05a127c%40group.calendar.google.com/public/basic.ics",
@@ -6866,7 +6900,7 @@
   },
   {
     "title": "CLOSED",
-    "date": "2026-12-25T00:00:00.000Z",
+    "date": "2026-12-31T00:00:00.000Z",
     "location": "Velum Fermentation",
     "link": "https://www.velumfermentation.com/events/",
     "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
@@ -6875,8 +6909,8 @@
     "city": "pgh"
   },
   {
-    "title": "Monday Jam",
-    "date": "2026-12-28T23:00:00.000Z",
+    "title": "CLOSED",
+    "date": "2026-12-25T00:00:00.000Z",
     "location": "Velum Fermentation",
     "link": "https://www.velumfermentation.com/events/",
     "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
@@ -6895,8 +6929,8 @@
     "city": "pgh"
   },
   {
-    "title": "CLOSED",
-    "date": "2026-12-31T00:00:00.000Z",
+    "title": "Monday Jam",
+    "date": "2026-12-28T23:00:00.000Z",
     "location": "Velum Fermentation",
     "link": "https://www.velumfermentation.com/events/",
     "source": "https://calendar.google.com/calendar/ical/c_8504edaf8e8eb89489e7149a27c5753189f7311346461219318cecb74090e686%40group.calendar.google.com/public/basic.ics",
@@ -7193,6 +7227,15 @@
     "city": "pgh"
   },
   {
+    "title": "Inoculated City, Skeletonized, Sucker, In Country",
+    "date": "2027-01-04T01:00:00.000Z",
+    "location": "The Mr. Roboto Project",
+    "link": "https://www.therobotoproject.com/calendar.html",
+    "source": "https://www.therobotoproject.com/calendar.html",
+    "hasTime": true,
+    "city": "pgh"
+  },
+  {
     "title": "Not Worth Asking, First Lunch, Pluck, Ryebread",
     "date": "2027-01-10T00:00:00.000Z",
     "location": "The Mr. Roboto Project",
@@ -7213,6 +7256,16 @@
     "city": "pgh"
   },
   {
+    "title": "Frogs, Sine of the Decline, Gooch, Frogtown",
+    "date": "2027-01-14T00:00:00.000Z",
+    "location": "The Mr. Roboto Project",
+    "link": "https://www.therobotoproject.com/calendar.html",
+    "source": "https://www.therobotoproject.com/calendar.html",
+    "hasTime": true,
+    "poster": "https://i.imgur.com/gjP9fRy.jpeg",
+    "city": "pgh"
+  },
+  {
     "title": "Ego Sum, Mires, Heavy Peasant, You Should Have Brought Me Flowers",
     "date": "2027-01-16T01:00:00.000Z",
     "location": "The Mr. Roboto Project",
@@ -7229,6 +7282,15 @@
     "source": "https://www.therobotoproject.com/calendar.html",
     "hasTime": true,
     "poster": "https://i.imgur.com/X1IW6Pj.png",
+    "city": "pgh"
+  },
+  {
+    "title": "Signal Otter Films Double Feature: Dog Movie & Puppygirl",
+    "date": "2027-01-17T12:30:00.000Z",
+    "location": "The Mr. Roboto Project",
+    "link": "https://www.therobotoproject.com/calendar.html",
+    "source": "https://www.therobotoproject.com/calendar.html",
+    "hasTime": true,
     "city": "pgh"
   },
   {
