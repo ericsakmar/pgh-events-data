@@ -997,7 +997,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72caf9f2f9dea611c2589ffccad"
+    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72caf9f2f9dea611c2589ffccad"
   },
   {
     "title": "Bottlerocket Staff Picks",
@@ -1017,7 +1017,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da841c38dd0441cd28534c84c163"
+    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da841c38dd0441cd28534c84c163"
   },
   {
     "title": "Up Next! at The Government Center",
@@ -1027,7 +1027,7 @@
     "tags": [
       "playlist"
     ],
-    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84359a29499d4fa24f53727336"
+    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84359a29499d4fa24f53727336"
   },
   {
     "title": "DLTSGDOM!: Now Playing",
@@ -1098,6 +1098,16 @@
       "youtube channel"
     ],
     "image": "https://i2.ytimg.com/vi/1KBPrkQibwA/hqdefault.jpg"
+  },
+  {
+    "title": "Make podcast equipment more expensive #albumreview #comedypodcast",
+    "subtitle": "I Quit My Band",
+    "url": "https://www.youtube.com/shorts/i9_dNhw3dCM",
+    "timestamp": "2026-12-21T01:44:34.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i2.ytimg.com/vi/i9_dNhw3dCM/hqdefault.jpg"
   },
   {
     "title": "Empty souls… #comedypodcast #tommorello",
@@ -1238,16 +1248,6 @@
       "youtube channel"
     ],
     "image": "https://i1.ytimg.com/vi/t8qF7GVCC5c/hqdefault.jpg"
-  },
-  {
-    "title": "It’s your fault he’s sick #skit #bandguys #comedypodcast",
-    "subtitle": "I Quit My Band",
-    "url": "https://www.youtube.com/shorts/9S0aghAcGB4",
-    "timestamp": "2026-11-24T20:28:41.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/9S0aghAcGB4/hqdefault.jpg"
   },
   {
     "title": "[Modest Director] Suicide Eyes - December 02, 2026",
@@ -1720,6 +1720,16 @@
     "image": "https://i3.ytimg.com/vi/ffjCq6utDb8/hqdefault.jpg"
   },
   {
+    "title": "Motion City Soundtrack - L.G. FUAD Live Four Chord Music Festival #poppunk",
+    "subtitle": "NO SKIP",
+    "url": "https://www.youtube.com/shorts/LM0g_inZ0d4",
+    "timestamp": "2026-12-20T21:00:14.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i1.ytimg.com/vi/LM0g_inZ0d4/hqdefault.jpg"
+  },
+  {
     "title": "Silverstein - My Heroine Live Pittsburgh PA #posthardcore",
     "subtitle": "NO SKIP",
     "url": "https://www.youtube.com/shorts/1FjGJ3clP7g",
@@ -1860,14 +1870,54 @@
     "image": "https://i1.ytimg.com/vi/lWC1R1M69TE/hqdefault.jpg"
   },
   {
-    "title": "Footballhead - Diversion Live Pittsburgh PA #emogrunge",
-    "subtitle": "NO SKIP",
-    "url": "https://www.youtube.com/shorts/-SRBAPReTB4",
-    "timestamp": "2026-12-17T13:00:03.000Z",
+    "title": "Pluck - Live at Roboto - Pittsburgh, PA - 12-19-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=_2mmuQje62A",
+    "timestamp": "2026-12-21T04:41:42.000Z",
     "tags": [
       "youtube channel"
     ],
-    "image": "https://i2.ytimg.com/vi/-SRBAPReTB4/hqdefault.jpg"
+    "image": "https://i4.ytimg.com/vi/_2mmuQje62A/hqdefault.jpg"
+  },
+  {
+    "title": "The Chomps - Live at Roboto - Pittsburgh, PA - 12-19-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=Fiva4gLou8Q",
+    "timestamp": "2026-12-21T04:41:10.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i3.ytimg.com/vi/Fiva4gLou8Q/hqdefault.jpg"
+  },
+  {
+    "title": "Constellation X - Live at Roboto - Pittsburgh, PA - 12-19-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=SxFWCJCyhH4",
+    "timestamp": "2026-12-21T04:41:02.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i4.ytimg.com/vi/SxFWCJCyhH4/hqdefault.jpg"
+  },
+  {
+    "title": "Twin Lakes - Live at Roboto - Pittsburgh, PA - 12-19-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=_zYfuyki5h8",
+    "timestamp": "2026-12-21T04:38:22.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i4.ytimg.com/vi/_zYfuyki5h8/hqdefault.jpg"
+  },
+  {
+    "title": "Dexter Reid - Live at Roboto - Pittsburgh, PA - 12-19-2026 (FULL SHOW)",
+    "subtitle": "Plankfan",
+    "url": "https://www.youtube.com/watch?v=mp6q2UXDNqc",
+    "timestamp": "2026-12-21T04:35:32.000Z",
+    "tags": [
+      "youtube channel"
+    ],
+    "image": "https://i2.ytimg.com/vi/mp6q2UXDNqc/hqdefault.jpg"
   },
   {
     "title": "Love Monologue - Live at Roboto - Pittsburgh, PA - 12-17-2026 (FULL SHOW)",
@@ -1968,56 +2018,6 @@
       "youtube channel"
     ],
     "image": "https://i2.ytimg.com/vi/EM8t2HdEqDE/hqdefault.jpg"
-  },
-  {
-    "title": "Flash Thunder - Live at 829 Industry St. - Pittsburgh, PA - 12-12-2026 (FULL SHOW)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=wQaXg-qUmKs",
-    "timestamp": "2026-12-14T04:58:19.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i4.ytimg.com/vi/wQaXg-qUmKs/hqdefault.jpg"
-  },
-  {
-    "title": "Illiterates - Live at 829 Industry St. - Pittsburgh, PA - 12-12-2026 (FULL SHOW)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=IpibmnA2ONY",
-    "timestamp": "2026-12-14T04:56:05.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/IpibmnA2ONY/hqdefault.jpg"
-  },
-  {
-    "title": "City Escape Artist - Live at 222 Ormsby - Pittsburgh, PA 12-12-2026 (FULL SHOW AUDIO)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=FOy_J8QDkOk",
-    "timestamp": "2026-12-13T05:59:15.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i3.ytimg.com/vi/FOy_J8QDkOk/hqdefault.jpg"
-  },
-  {
-    "title": "Inco Fido - Live at 222 Ormsby - Pittsburgh, PA 12-12-2026 (FULL SHOW AUDIO)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=m-KfcgBHTaM",
-    "timestamp": "2026-12-13T05:58:40.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/m-KfcgBHTaM/hqdefault.jpg"
-  },
-  {
-    "title": "Story Of The Year - Live at Stage AE - Pittsburgh, PA - 12-11-2026 (FULL SHOW AUDIO)",
-    "subtitle": "Plankfan",
-    "url": "https://www.youtube.com/watch?v=9HUSYgxejwU",
-    "timestamp": "2026-12-12T21:45:12.000Z",
-    "tags": [
-      "youtube channel"
-    ],
-    "image": "https://i2.ytimg.com/vi/9HUSYgxejwU/hqdefault.jpg"
   },
   {
     "title": "Live & Direct Session with Clear Creek SP",
